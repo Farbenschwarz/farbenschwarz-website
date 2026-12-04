@@ -76,12 +76,32 @@
     .platform .symbol{font-size:23px;line-height:1;color:var(--cyan)}
     .platform strong{display:block;font-size:15px;line-height:1.2}
     .platform small{display:block;color:#c4c1c0;font-size:10px;margin-top:6px}
-    .album{padding:55px 0;border-bottom:1px solid var(--edge)}
-    .album-inner{display:grid;grid-template-columns:1fr auto;gap:25px;align-items:center;border-left:4px solid var(--pink);padding-left:26px}
-    .album .eyebrow{font-size:11px;color:var(--pink);font-weight:900;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
-    .album h2{font-size:clamp(30px,3.8vw,49px)}
-    .album p{margin:12px 0 0;color:var(--muted);font-size:14px;max-width:640px}
-    .album-year{display:flex;align-items:center;justify-content:center;color:var(--yellow);font-size:clamp(28px,5vw,63px);font-family:Impact,'Arial Black',Arial,sans-serif;letter-spacing:-1px;transform:rotate(-5deg);opacity:.9;min-width:165px}
+    /* ALBUMVORSCHAU: Das Leben ist hart */
+    .album{padding:80px 0 85px;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);background:radial-gradient(ellipse at 22% 20%,rgba(167,30,26,.17),transparent 46%),linear-gradient(145deg,#130e11 0%,#0d0c10 65%,#100d0e 100%)}
+    .album-heading{margin-bottom:32px}
+    .album-feature{display:grid;grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr);align-items:start;gap:43px}
+    .album-cover{position:relative;margin:0;min-width:0}
+    .album-cover img{width:100%;aspect-ratio:1;object-fit:cover;border:1px solid #ffffff30;border-radius:5px;box-shadow:0 20px 60px #000b}
+    .album-stamp{position:absolute;top:17px;left:-12px;padding:7px 13px;background:var(--yellow);color:#151014;font-size:11px;font-weight:900;letter-spacing:1.1px;text-transform:uppercase;transform:rotate(-5deg);box-shadow:0 7px 21px #0009}
+    .album-copy{min-width:0}
+    .album-copy h2{font-size:clamp(40px,5vw,66px);margin:3px 0 16px}
+    .album-copy h2 span{color:var(--yellow)}
+    .album-meta{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 23px}
+    .album-meta span{font-size:10px;line-height:1.4;text-transform:uppercase;letter-spacing:1px;font-weight:900;color:#e6d9d4;border:1px solid #766061;border-radius:2px;padding:6px 9px;background:#ffffff08}
+    .album-copy p{font-size:14px;line-height:1.82;color:#d4cecc;margin:0 0 15px}
+    .album-copy .album-lead{font-size:clamp(17px,2vw,21px);line-height:1.55;font-weight:800;color:#fff4de;margin-bottom:21px}
+    .album-copy .album-small{font-size:12px;color:#bbb1b0;margin:22px 0 0;padding-left:13px;border-left:2px solid var(--pink)}
+    .album-track-panel{margin-top:45px;padding:27px 32px 22px;background:#181619;border:1px solid #514247;border-radius:5px}
+    .album-track-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:20px}
+    .album-track-head h3{font-family:Impact,'Arial Black',Arial,sans-serif;font-size:clamp(27px,3vw,35px);line-height:1.1;letter-spacing:.2px;text-transform:uppercase;margin:0}
+    .album-track-head p{font-size:12px;color:#bdb4b3;margin:0;text-align:right}
+    .album-tracklist{list-style:none;counter-reset:albumtrack;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(7,auto);grid-auto-flow:column;gap:0 32px;margin:0;padding:0}
+    .album-tracklist li{counter-increment:albumtrack;display:grid;grid-template-columns:30px minmax(0,1fr);gap:9px;align-items:baseline;border-bottom:1px solid #ffffff1b;padding:10px 0;font-size:14px;line-height:1.45;font-weight:700;color:#f0e8e4;min-width:0}
+    .album-tracklist li::before{content:counter(albumtrack, decimal-leading-zero);color:var(--pink);font-size:11px;font-weight:900;letter-spacing:1px;font-variant-numeric:tabular-nums}
+    .album-tracklist li:last-child{color:var(--yellow)}
+    .album-tracklist li:last-child::before{color:var(--yellow)}
+    @media(max-width:850px){.album-feature{gap:26px}.album-track-panel{padding:23px 22px}.album-tracklist{gap:0 20px}}
+    @media(max-width:650px){.album{padding:55px 0}.album-feature{grid-template-columns:1fr;gap:26px}.album-cover{max-width:500px;margin:0 auto}.album-copy h2{font-size:clamp(41px,10vw,60px)}.album-track-panel{margin-top:32px;padding:20px 18px}.album-track-head{display:block}.album-track-head p{margin-top:7px;text-align:left}.album-tracklist{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}.album-tracklist li{padding:9px 0}}
     .about{padding:73px 0 80px}
     .about-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:72px}
     .about h2{font-size:clamp(35px,4vw,51px)}
@@ -147,7 +167,7 @@
     <section class="section news-section" id="aktuell" aria-labelledby="news-heading">
   <div class="wrap">
     <div class="section-head">
-      <div><p class="section-index">01 / Neuheiten</p><h2 id="news-heading">Frisch aus <span>den Alpen</span></h2></div>
+      <div><p class="section-index">Neuheiten</p><h2 id="news-heading">Frisch aus <span>den Alpen</span></h2></div>
       <p class="section-note">Offizielle Mitteilung aus dem Farbenschwarz-Kinderliedwesen. Haftung ausgeschlossen.</p>
     </div>
     <div class="release">
@@ -174,7 +194,7 @@
 </section>
     <section class="section" id="musik" aria-labelledby="music-heading">
       <div class="wrap">
-        <div class="section-head"><div><p class="section-index">02 / Musikalische Vergehen</p><h2 id="music-heading">Die <span>Beweisstücke</span></h2></div><p class="section-note">Vier Kostproben aus dem Farbenschwarz-Universum mit Verdacht auf Moralzerlegung.</p></div>
+        <div class="section-head"><div><p class="section-index">Musikalische Vergehen</p><h2 id="music-heading">Die <span>Beweisstücke</span></h2></div><p class="section-note">Vier Kostproben aus dem Farbenschwarz-Universum mit Verdacht auf Moralzerlegung.</p></div>
         <div class="covers">
           <article class="song"><img src="cover-will-mer-schwiizer-sind.webp" width="820" height="820" loading="lazy" alt="Originalcover Will mir Schwiizer sind – ein weisshaariger Schweizer mit Akkordeon vor Alpen und Schweizerfahne"><div class="song-copy"><h3 class="song-title">Will mer Schwiizer sind</h3><p class="song-note">Eine heimatverbundene musikalische Selbstanzeige.</p><div class="song-links"><a class="song-link" href="https://open.spotify.com/intl-de/track/5tKSxnLQIwmU5NAnxkdQp8?si=ecd0fa284bcb4533" target="_blank" rel="noopener noreferrer" aria-label="Will mer Schwiizer sind auf Spotify öffnen">Spotify ↗</a><a class="song-link youtube" href="https://www.youtube.com/watch?v=QmD90kzmcQE" target="_blank" rel="noopener noreferrer" aria-label="Will mer Schwiizer sind auf YouTube ansehen">YouTube ↗</a></div></div></article>
           <article class="song"><img src="cover-moench.webp" width="820" height="820" loading="lazy" alt="Originalcover Es ist so schön, ein Mönch zu sein – ausgelassen feiernde Mönche mit Bierkrug an einer reich gedeckten Tafel"><div class="song-copy"><h3 class="song-title">Es ist so schön, ein Mönch zu sein</h3><p class="song-note">Andacht mit ungewissem Ausgang.</p><div class="song-links"><a class="song-link" href="https://open.spotify.com/intl-de/album/46F3h3GAnami5XSrL98Zpv?si=ld3MF8DyTJqYko-IKnqrvg" target="_blank" rel="noopener noreferrer" aria-label="Es ist so schön, ein Mönch zu sein auf Spotify öffnen">Spotify ↗</a><a class="song-link youtube" href="https://www.youtube.com/watch?v=MA7KA08mIXs" target="_blank" rel="noopener noreferrer" aria-label="Es ist so schön, ein Mönch zu sein auf YouTube ansehen">YouTube ↗</a></div></div></article>
@@ -185,7 +205,7 @@
     </section>
     <section class="section listen" id="streaming" aria-labelledby="stream-title">
       <div class="wrap listen-grid">
-        <div><p class="section-index">03 / Ungeniert online</p><h2 id="stream-title">Bitte <span>nicht</span><br>drücken.</h2><p>Farbenschwarz zum Anhören – das Bundesamt für Gesundheit rät aufgrund unklarer Hinweise der WHO vom Konsum ab.</p></div>
+        <div><p class="section-index">Ungeniert online</p><h2 id="stream-title">Bitte <span>nicht</span><br>drücken.</h2><p>Farbenschwarz zum Anhören – das Bundesamt für Gesundheit rät aufgrund unklarer Hinweise der WHO vom Konsum ab.</p></div>
         <div class="links">
           <a class="platform" href="https://open.spotify.com/search/Farbenschwarz" target="_blank" rel="noopener noreferrer" aria-label="Farbenschwarz auf Spotify suchen"><span class="symbol" aria-hidden="true">♫</span><span><strong>Spotify</strong><small>Jetzt suchen ↗</small></span></a>
           <a class="platform" href="https://www.youtube.com/results?search_query=Farbenschwarz" target="_blank" rel="noopener noreferrer" aria-label="Farbenschwarz auf YouTube suchen"><span class="symbol" aria-hidden="true">▶</span><span><strong>YouTube</strong><small>Jetzt suchen ↗</small></span></a>
@@ -194,10 +214,45 @@
       </div>
     </section>
     <section class="album" id="album" aria-labelledby="album-title">
-      <div class="wrap album-inner"><div><div class="eyebrow">04 / Planung · Für 2027</div><h2 id="album-title">Das Leben ist <span>hart.</span></h2><p>Das Album nimmt Gestalt an. Voraussichtlich 2027 auf allen Streamingdiensten. Aber seien Sie unbesorgt: Das Projekt wird wahrscheinlich eingestellt. <button class="paw paw-next" type="button" data-easter="album" aria-label="Kleines Geheimnis beim Album entdecken" title="Das sieht verdächtig aus">✣</button></p></div><div class="album-year" aria-label="Geplant für 2027">2027</div></div>
+      <div class="wrap">
+        <div class="album-heading"><p class="section-index">Planung</p></div>
+        <div class="album-feature">
+          <figure class="album-cover">
+            <img src="album-das-leben-ist-hart.webp" width="1000" height="1000" loading="lazy" alt="Albumcover Das Leben ist hart: rot glühender Himmel, Gott zeigt den Mittelfinger in Richtung der Geistlichen bei einem ausgebrannten Scheiterhaufen">
+            <span class="album-stamp">Album · 2027</span>
+          </figure>
+          <div class="album-copy">
+            <h2 id="album-title">Das Leben ist <span>hart.</span></h2>
+            <div class="album-meta"><span>13 Lieder</span><span>42:00 Minuten</span><span>Geplant für 2027</span></div>
+            <p class="album-lead">Dreizehn Lieder. Zweiundvierzig Minuten. Und kein einziger vernünftiger Grund, warum das alles passieren musste.</p>
+            <p>Farbenschwarz nimmt Sie mit auf eine musikalische Achterbahnfahrt ohne Sicherheitsbügel. Zunächst scheint die Welt noch in Ordnung: Es wird erschaffen, gepredigt, gefeiert, geliebt und sogar Briefmarken werden gesammelt. Doch der schöne Schein hält nicht ewig.</p>
+            <p>Je länger das Album dauert, desto dunkler werden die Geschichten. Country trifft auf Moritat, Gospel auf Rock’n’Roll, Walzer auf Wahnsinn. Religion, Liebe, Verbrechen und menschliche Abgründe bekommen gleichermassen ihr Fett weg – manchmal im selben Takt.</p>
+            <p>Am Schluss wartet <em>Himmel auf Erden</em>. Ob das als Trost gedacht ist, muss jeder selbst entscheiden. Sicher ist nur: <strong>Die 42 Minuten sind kein Zufall.</strong></p>
+            <p class="album-small">Voraussichtlich 2027 auf allen Streamingdiensten. Aber seien Sie unbesorgt: Das Projekt wird wahrscheinlich eingestellt. <button class="paw paw-next" type="button" data-easter="album" aria-label="Kleines Geheimnis beim Album entdecken" title="Das sieht verdächtig aus">✣</button></p>
+          </div>
+        </div>
+        <div class="album-track-panel">
+          <div class="album-track-head"><h3>Die Trackliste</h3><p>Die komplette Reise. Umtausch ausgeschlossen.</p></div>
+          <ol class="album-tracklist">
+            <li>Im Anfang</li>
+            <li>Lies die Bibel</li>
+            <li>Halleluja, schöner Morgen</li>
+            <li>Oh Gabi!</li>
+            <li>Der Parfümeur</li>
+            <li>Briefmarkensammlung</li>
+            <li>Colorado River</li>
+            <li>Des Bänkelsängers Moritat</li>
+            <li>Sorry total</li>
+            <li>Es ist so schön, ein Mönch zu sein</li>
+            <li>Christendrill</li>
+            <li>Das Leben ist hart</li>
+            <li>Himmel auf Erden</li>
+          </ol>
+        </div>
+      </div>
     </section>
     <section class="about" id="projekt" aria-labelledby="about-heading">
-      <div class="wrap about-grid"><div><p class="section-index">05 / Unnötige Hintergrundinformationen</p><h2 id="about-heading">Was ist<br><span>Farbenschwarz?</span></h2></div><div class="about-copy"><p>Farbenschwarz ist ein Schweizer Satire-Musikprojekt mit Wurzeln im Jahr 1997. Es erzählt seltsame Geschichten, wechselt Genres nach Gutdünken und nimmt Musik erstaunlich ernst – sich selbst eher weniger.</p><p>Wir fragen uns ernsthaft, ob eine Gratis-Website für dieses Projekt nicht masslos übertrieben ist.</p></div></div>
+      <div class="wrap about-grid"><div><p class="section-index">Unnötige Hintergrundinformationen</p><h2 id="about-heading">Was ist<br><span>Farbenschwarz?</span></h2></div><div class="about-copy"><p>Farbenschwarz ist ein Schweizer Satire-Musikprojekt mit Wurzeln im Jahr 1997. Es erzählt seltsame Geschichten, wechselt Genres nach Gutdünken und nimmt Musik erstaunlich ernst – sich selbst eher weniger.</p><p>Wir fragen uns ernsthaft, ob eine Gratis-Website für dieses Projekt nicht masslos übertrieben ist.</p></div></div>
     </section>
   </main>
   <footer class="footer"><div class="wrap"><div class="footer-inner"><small>© <span id="year">2026</span> Farbenschwarz · Sämtliche Rechte vorbehalten.<br>Sämtliche Pflichten höflich abgelehnt.</small><div><a href="#start">Nach oben ↑</a><button type="button" class="paw" data-easter="footer" aria-label="Verdächtiges Zeichen am Seitenende entdecken" title="Ein völlig gewöhnliches Zeichen">✣</button></div></div><div class="secret" id="secret" aria-live="polite"><strong>Amt für musikalische Unfälle · Geheime Meldung Nr. 003</strong><p>Sie haben tatsächlich alle drei verdächtigen Symbole gefunden. Eine bemerkenswerte Leistung für jemanden, der offenbar nichts Besseres zu tun hat. Als Belohnung erhalten Sie dieses Zertifikat der absoluten Nutzlosigkeit. Der Pudel verweigert weiterhin jede Aussage.</p></div></div></footer>
