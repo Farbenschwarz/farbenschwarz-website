@@ -147,13 +147,24 @@
     .archive-invite strong{display:block;color:#fff;font-size:17px;margin-bottom:4px}
     .archive-invite .btn{flex-shrink:0}
     @media(max-width:630px){.archive-invite{padding:19px 18px;display:block}.archive-invite .btn{margin-top:17px;width:100%}}
+
+    /* Dezember 2026: Das neue Album eröffnet die Neuheiten, Heidi folgt darunter. */
+    .album-in-news{padding:0 0 52px;background:none;border:0}
+    .album-in-news .album-cover img{object-fit:contain}
+    .album-in-news .album-stamp{font-size:11px}
+    .album-in-news .album-track-panel{margin-top:28px}
+    .news-next{display:flex;align-items:end;justify-content:space-between;gap:28px;margin:12px 0 30px;padding-top:51px;border-top:1px solid #65515b}
+    .news-next .section-index{margin-bottom:12px}
+    .news-next h2 span{color:var(--yellow)}
+    @media(max-width:760px){.news-next{display:block;padding-top:38px}.news-next .section-note{margin-top:12px;max-width:500px}}
+    @media(max-width:420px){.album-in-news .album-stamp{left:-3px;font-size:10px}}
   </style>
 </head>
 <body>
   <header class="header">
     <div class="wrap header-inner">
       <a class="brand" href="#start" aria-label="Farbenschwarz – Startseite"><span class="one">F</span><span class="two">A</span><span class="three">R</span><span class="four">B</span><span class="five">EN</span><span class="white">SCHWARZ</span></a>
-      <nav class="nav" aria-label="Hauptnavigation"><a href="#aktuell">Neuheiten</a><a href="#musik">Lieder</a><a class="nav-highlight" href="#streaming">Streams ↗</a><a href="#album">Planung</a><a href="#projekt">Info</a></nav>
+      <nav class="nav" aria-label="Hauptnavigation"><a href="#aktuell">Neuheiten</a><a href="#musik">Lieder</a><a class="nav-highlight" href="#streaming">Streams ↗</a><a href="#projekt">Info</a></nav>
     </div>
   </header>
   <main id="start">
@@ -163,19 +174,59 @@
           <div class="kicker">Schweizer Musikprojekt · Ungefragt seit 1997</div>
           <h1 id="hero-title">Musik, die<br><em>keiner</em><br>bestellt hat.</h1>
           <p class="intro">Musikalische Unfälle und hinterhältige Ohrwurmanschläge. Farbenschwarz macht Musik für Menschen mit einer gewissen Leidensfähigkeit.</p>
-          <div class="actions"><a class="btn primary" href="#aktuell">Neu: S’Heidi <span aria-hidden="true">↓</span></a><a class="btn" href="#streaming">Zu den Plattformen <span aria-hidden="true">↗</span></a></div>
+          <div class="actions"><a class="btn primary" href="#aktuell">Neu: Das Leben ist hart <span aria-hidden="true">↓</span></a><a class="btn" href="#streaming">Zu den Plattformen <span aria-hidden="true">↗</span></a></div>
         </div>
         <figure class="hero-image"><img src="logo-farbenschwarz.webp" width="1100" height="1100" fetchpriority="high" alt="Das Farbenschwarz-Logo: ein halb farbenfroher, halb angekohlter Pudel mit Krone und wildem Blick"><figcaption>Wie ein bunter Pudel, nur angebrannt!</figcaption><button type="button" class="paw paw-in-hero" data-easter="pudel" aria-label="Verdächtige Pfote untersuchen" title="Was war das denn?">✣</button></figure>
       </div>
     </section>
     <div class="slogan"><b>✳</b> Verfügbar auf allen Streamingdiensten. Leider. <b>✳</b></div>
     <section class="section news-section" id="aktuell" aria-labelledby="news-heading">
-  <div class="wrap">
-    <div class="section-head">
-      <div><p class="section-index">Neuheiten</p><h2 id="news-heading">Frisch aus <span>den Alpen</span></h2></div>
-      <p class="section-note">Offizielle Mitteilung aus dem Farbenschwarz-Kinderliedwesen. Haftung ausgeschlossen.</p>
-    </div>
-    <div class="release">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="section-index">Neuheiten</p><h2 id="news-heading">Ab dem Weihnachtstag <span>in der Krippe</span></h2></div>
+          <p class="section-note">Dreizehn Lieder. Zweiundvierzig Minuten. Kein Anspruch auf Erlösung.</p>
+        </div>
+
+        <section class="album album-in-news" id="album" aria-labelledby="album-title">
+          <div class="album-feature">
+          <figure class="album-cover">
+            <img src="album-das-leben-ist-hart.webp" width="1000" height="1000" loading="lazy" alt="Neues Albumcover Das Leben ist hart von Farbenschwarz">
+            <span class="album-stamp">Album · 25.12.2026</span>
+          </figure>
+          <div class="album-copy">
+            <h2 id="album-title">Das Leben ist <span>hart.</span></h2>
+            <div class="album-meta"><span>13 Lieder</span><span>42:00 Minuten</span><span>Ab 25.12.2026</span></div>
+            <p class="album-lead">Dreizehn Lieder. Zweiundvierzig Minuten. Und kein einziger vernünftiger Grund, warum das alles passieren musste.</p>
+            <p>Farbenschwarz nimmt Sie/dich/Pudel mit auf eine musikalische Achterbahnfahrt ohne Sicherheitsbügel. Zunächst scheint die Welt noch in Ordnung – und zwar 13 Sekunden lang. Dann wird gepredigt, gehuldigt, geliebt, gestorben, gelitten, getrunken ...</p>
+            <p>Sicher ist nur: <strong>Hören vergeudet Lebenszeit.</strong></p>
+            <p class="album-small">Kaum mehr aufzuhalten: ab 25.12.2026 auf allen Streamingdiensten. Physisch nicht zu kaufen – immerhin! <button class="paw paw-next" type="button" data-easter="album" aria-label="Kleines Geheimnis beim Album entdecken" title="Das sieht verdächtig aus">✣</button></p>
+          </div>
+        </div>
+          <div class="album-track-panel">
+          <div class="album-track-head"><h3>Die Trackliste</h3><p>Die komplette Reise. Umtausch ausgeschlossen.</p></div>
+          <ol class="album-tracklist">
+            <li>Im Anfang</li>
+            <li>Lies die Bibel</li>
+            <li>Halleluja, schöner Morgen</li>
+            <li>Oh Gabi!</li>
+            <li>Der Parfümeur</li>
+            <li>Briefmarkensammlung</li>
+            <li>Colorado River</li>
+            <li>Des Bänkelsängers Moritat</li>
+            <li>Sorry total</li>
+            <li>Es ist so schön, ein Mönch zu sein</li>
+            <li>Christendrill</li>
+            <li>Das Leben ist hart</li>
+            <li>Himmel auf Erden</li>
+          </ol>
+        </div>
+        </section>
+
+        <div class="news-next">
+          <div><p class="section-index">Weitere Neuheiten</p><h2>Frisch aus <span>den Alpen</span></h2></div>
+          <p class="section-note">Offizielle Mitteilung aus dem Farbenschwarz-Kinderliedwesen. Haftung ausgeschlossen.</p>
+        </div>
+        <div class="release">
       <div class="release-art">
         <img src="cover-heidi.webp" width="900" height="900" alt="Cover S’Heidi: Schweizer Alpen, Geissen, ein Holzschild und grotesk-komische Figuren" loading="lazy">
         <span class="release-stamp">Neu veröffentlicht</span>
@@ -195,8 +246,8 @@
         </div>
       </div>
     </div>
-  </div>
-</section>
+      </div>
+    </section>
     <section class="section" id="musik" aria-labelledby="music-heading">
       <div class="wrap">
         <div class="section-head"><div><p class="section-index">Musikalische Vergehen</p><h2 id="music-heading">Die <span>Beweisstücke</span></h2></div><p class="section-note">Vier Kostproben aus dem Farbenschwarz-Universum mit Verdacht auf Moralzerlegung.</p></div>
@@ -219,43 +270,6 @@
           <a class="platform" href="https://open.spotify.com/search/Farbenschwarz" target="_blank" rel="noopener noreferrer" aria-label="Farbenschwarz auf Spotify suchen"><span class="symbol" aria-hidden="true">♫</span><span><strong>Spotify</strong><small>Jetzt suchen ↗</small></span></a>
           <a class="platform" href="https://www.youtube.com/results?search_query=Farbenschwarz" target="_blank" rel="noopener noreferrer" aria-label="Farbenschwarz auf YouTube suchen"><span class="symbol" aria-hidden="true">▶</span><span><strong>YouTube</strong><small>Jetzt suchen ↗</small></span></a>
           <a class="platform" href="https://music.apple.com/ch/artist/farbenschwarz/6814561334" target="_blank" rel="noopener noreferrer" aria-label="Farbenschwarz-Künstlerprofil auf Apple Music öffnen"><span class="symbol" aria-hidden="true">♪</span><span><strong>Apple Music</strong><small>Künstlerprofil ↗</small></span></a>
-        </div>
-      </div>
-    </section>
-    <section class="album" id="album" aria-labelledby="album-title">
-      <div class="wrap">
-        <div class="album-heading"><p class="section-index">Planung</p></div>
-        <div class="album-feature">
-          <figure class="album-cover">
-            <img src="album-das-leben-ist-hart.webp" width="1000" height="1000" loading="lazy" alt="Albumcover Das Leben ist hart: roter Wolkenhimmel, eine Hand zeigt den Mittelfinger über einem düsteren mittelalterlichen Richtplatz">
-            <span class="album-stamp">Album · 2027</span>
-          </figure>
-          <div class="album-copy">
-            <h2 id="album-title">Das Leben ist <span>hart.</span></h2>
-            <div class="album-meta"><span>13 Lieder</span><span>42:00 Minuten</span><span>Geplant für 2027</span></div>
-            <p class="album-lead">Dreizehn Lieder. Zweiundvierzig Minuten. Und kein einziger vernünftiger Grund, warum das alles passieren musste.</p>
-            <p>Farbenschwarz nimmt Sie/dich/Pudel mit auf eine musikalische Achterbahnfahrt ohne Sicherheitsbügel. Zunächst scheint die Welt noch in Ordnung – und zwar 13 Sekunden lang. Dann wird gepredigt, gehuldigt, geliebt, gestorben, gelitten, getrunken ...</p>
-            <p>Sicher ist nur: <strong>Hören vergeudet Lebenszeit.</strong></p>
-            <p class="album-small">Voraussichtlich 2027 auf allen Streamingdiensten. Aber seien Sie unbesorgt: Das Projekt wird wahrscheinlich eingestellt. <button class="paw paw-next" type="button" data-easter="album" aria-label="Kleines Geheimnis beim Album entdecken" title="Das sieht verdächtig aus">✣</button></p>
-          </div>
-        </div>
-        <div class="album-track-panel">
-          <div class="album-track-head"><h3>Die Trackliste</h3><p>Die komplette Reise. Umtausch ausgeschlossen.</p></div>
-          <ol class="album-tracklist">
-            <li>Im Anfang</li>
-            <li>Lies die Bibel</li>
-            <li>Halleluja, schöner Morgen</li>
-            <li>Oh Gabi!</li>
-            <li>Der Parfümeur</li>
-            <li>Briefmarkensammlung</li>
-            <li>Colorado River</li>
-            <li>Des Bänkelsängers Moritat</li>
-            <li>Sorry total</li>
-            <li>Es ist so schön, ein Mönch zu sein</li>
-            <li>Christendrill</li>
-            <li>Das Leben ist hart</li>
-            <li>Himmel auf Erden</li>
-          </ol>
         </div>
       </div>
     </section>
