@@ -5,17 +5,136 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0a0c">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Eduard von Farbenschwarz: Eigene Liedseite im Farbenschwarz-Archiv. Text und Hintergrundinformationen folgen.">
-<meta name="robots" content="noindex,follow">
+<meta name="description" content="Eduard von Farbenschwarz: vollständiger Liedtext, Analyse und Hintergründe zu einer ersten Jachtfahrt, einem rätselhaften Verschwinden und reichlich Yo-ho-ho.">
+<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://farbenschwarz.ch/lieder/eduard/">
-<title>Eduard | Farbenschwarz</title>
+<title>Eduard – Liedtext, Analyse und Hintergründe | Farbenschwarz</title>
 <link rel="icon" href="../../favicon.png" type="image/png">
 <link rel="stylesheet" href="../archiv.css">
+<style>
+.lyricsbox{margin:34px 0 26px}
+.storygrid{margin:0 0 68px;grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);gap:24px}
+.analysis-panel h2{font-size:clamp(27px,3.4vw,36px);line-height:1.17}
+.analysis-panel h3{font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.38;letter-spacing:0;margin:25px 0 10px;color:var(--yellow)}
+.analysis-panel p{line-height:1.85}
+.glossary-panel h2{font-size:clamp(26px,3.2vw,36px)}
+.glossary-entry{padding:0 0 14px;margin:0 0 17px;border-bottom:1px solid #ffffff1e}
+.glossary-entry:last-of-type{border-bottom:0}
+.glossary-entry h3{font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.4;margin:0 0 5px;color:#fff}
+.glossary-entry p{margin:6px 0 0;font-size:13px}
+.verse.chant{color:#ffdf94;letter-spacing:.3px}
+.funkprobe{border-top:1px dashed #66515d;margin-top:18px;padding-top:18px}
+.funkprobe button{font:inherit;cursor:pointer;color:var(--yellow);border:1px dashed #a08a6d;border-radius:4px;background:transparent;padding:9px 12px;font-weight:800;font-size:12px}
+.funkprobe button:hover{background:#302630}
+.funkantwort{display:none;margin:12px 0 0!important;color:#f0ddb2!important;font-size:13px!important}
+.funkantwort.open{display:block}
+@media(max-width:800px){.storygrid{grid-template-columns:1fr;gap:20px}}
+</style>
+<script type="application/ld+json">{
+"@context":"https://schema.org",
+"@type":"MusicComposition",
+"name":"Eduard",
+"composer":{"@type":"MusicGroup","name":"Farbenschwarz"},
+"lyricist":{"@type":"MusicGroup","name":"Farbenschwarz"},
+"inLanguage":"de-CH",
+"url":"https://farbenschwarz.ch/lieder/eduard/"
+}</script>
 </head>
 <body>
-<header class="sitehead"><div class="wrap headinner"><a class="brand" href="../../" aria-label="Farbenschwarz-Startseite"><span class="pink">F</span><span class="yellow">A</span><span class="cyan">R</span><span class="green">B</span><span class="yellow">EN</span><span class="white">SCHWARZ</span></a><nav class="headlinks" aria-label="Hauptnavigation"><a href="../../">Startseite</a><a href="../../lieder/">Liedarchiv</a></nav></div></header>
-<main><div class="wrap"><nav class="breadcrumbs" aria-label="Brotkrumen"><a href="../../">Startseite</a><span>›</span><a href="../">Liedarchiv</a><span>›</span>Eduard</nav><section class="song-hero"><div class="song-top"><div class="song-cover"><img src="../covers/eduard.webp" alt="Cover zu Eduard" width="900" height="900" loading="lazy"></div><div class="song-heading"><p class="kicker">Akte / Farbenschwarz / Eduard</p><span class="tag ">Akte in Vorbereitung</span><h1>Eduard</h1><p class="lead">Diese Akte wurde eröffnet. Das Beweismaterial befindet sich noch in Bearbeitung.</p></div></div></section><div class="storygrid"><section class="panel"><p class="eyebrow">Angebliche Entstehung</p><h2>Wie es dazu kam</h2><p class="placeholder">Hier entstehen Unwahrheiten zum Lied.</p><p>Die Entstehungsgeschichte wird ergänzt, sobald die zuständige Stelle ihre Fantasie ausreichend sortiert hat.</p></section><section class="panel"><p class="eyebrow">Wissenswertes und völlig Unnötiges</p><h2>Randbemerkungen</h2><p>Weitere Hintergründe, amtlich ungeprüfte Anmerkungen und kleine Blödeleien werden hier nachgereicht.</p><p>Bis dahin wird um das übliche Mass an Misstrauen gebeten.</p></section></div><section class="lyricsbox" aria-labelledby="lyrics-title"><p class="eyebrow">Das schriftliche Beweismaterial</p><h2 id="lyrics-title">Der Liedtext</h2><p class="lyricsnote">Noch nicht hinterlegt. Keine Sorge: Es wird nichts unterschlagen, nur aufgeschoben.</p></section></div></main><div class="page-bottom"><div class="wrap"><div class="pager"><a href="../des-baenkelsaengers-moritat/"><small>← Vorheriges Lied</small>Des Bänkelsängers Moritat</a><a href="../es-ist-so-schoen-ein-moench-zu-sein/"><small>Nächstes Lied →</small>Es ist so schön, ein Mönch zu sein</a></div></div></div>
+<header class="sitehead">
+  <div class="wrap headinner">
+    <a class="brand" href="../../" aria-label="Farbenschwarz-Startseite"><span class="pink">F</span><span class="yellow">A</span><span class="cyan">R</span><span class="green">B</span><span class="yellow">EN</span><span class="white">SCHWARZ</span></a>
+    <nav class="headlinks" aria-label="Hauptnavigation"><a href="../../">Startseite</a><a href="../../lieder/">Liedarchiv</a></nav>
+  </div>
+</header>
+<main><div class="wrap">
+  <nav class="breadcrumbs" aria-label="Brotkrumen"><a href="../../">Startseite</a><span>›</span><a href="../">Liedarchiv</a><span>›</span>Eduard</nav>
+  <section class="song-hero" aria-labelledby="song-title">
+    <div class="song-top">
+      <div class="song-cover"><img src="../covers/eduard.webp" alt="Cover des Liedes Eduard, mit dem Schriftzug Käpt’n Narbenwarz und seine blauen Matrosen" width="900" height="900" loading="lazy"></div>
+      <div class="song-heading">
+        <p class="kicker">Akte / Farbenschwarz / Eduard</p>
+        <span class="tag ready">Liedtext und Hintergründe</span>
+        <h1 id="song-title"><span>Eduard</span></h1>
+        <p class="lead">Endlich genug Geld für die eigene Jacht. Die erste Fahrt sollte ein grosser Moment werden. Und wird es auch – nur leider nicht so, wie Eduard sich das vorgestellt hat.</p>
+        <div class="song-actions"><a class="btn primary" href="#lyrics-title">Liedtext lesen ↓</a><a class="btn cyan" href="#analysis-title">Unter der Lupe ↓</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lyricsbox" aria-labelledby="lyrics-title">
+    <p class="eyebrow">Das schriftliche Beweismaterial</p>
+    <h2 id="lyrics-title">Der vollständige Liedtext</h2>
+    <p class="lyricsnote">Reinschrift mit Zeichensetzung. Die Namensvarianten sind Absicht und bleiben an Bord.</p>
+    <p class="verse">Der Eduard, der Eduard
+hat für eine Jacht gespart.
+Der Eduard, der Eduard
+geht auf seine erste Fahrt.</p>
+    <p class="verse chant">Yo-ho-ho!
+Yo-ho-ho!
+Harr, harr, harr!
+Yo-ho-ho!
+Harr, harr, harr!
+Yo-ho-ho!</p>
+    <p class="verse">Sie werfen den Eduord
+ohne Kleider über Bord.</p>
+    <p class="verse">Die Jacht noch da, der Edi fort.</p>
+    <p class="verse">Die Jacht entschwindet mit der Meute.
+Der Edi treibt vielleicht noch heute.</p>
+    <p class="verse">Der Eduärd, der Eduärd –
+was geschah, man nicht erfährt.</p>
+    <p class="verse">Der Eduörd, der Eduörd
+bei Firmenfeiern nicht mehr stört.</p>
+  </section>
+
+  <div class="storygrid">
+    <section class="panel analysis-panel" aria-labelledby="analysis-title">
+      <p class="eyebrow">Unter der Lupe</p>
+      <h2 id="analysis-title">Einmal Jacht und zurück. Ohne Eduard.</h2>
+      <p>Am Anfang steht ein ganz gewöhnlicher Lebenstraum: <strong>Eduard hat lange gespart und kann endlich zu seiner ersten Fahrt aufbrechen.</strong> Die doppelte Namensnennung klingt fast wie ein fröhliches Kinderlied. Auch die einfachen Reime versprechen eine Geschichte, in der eigentlich nichts Schlimmes passieren dürfte.</p>
+      <h3>Eine Seefahrt, die ist … sehr kurz</h3>
+      <p>Das ausgiebige <strong>«Yo-ho-ho»</strong> stimmt auf Piratenromantik ein. Man könnte Abenteuer, Rum und raue Seebären erwarten. Stattdessen folgt die gesamte Katastrophe in zwei trockenen Zeilen: <strong>«Sie werfen den Eduord / ohne Kleider über Bord.»</strong> Wer «sie» sind, weshalb sie das tun und was aus Eduard wird, bleibt unerklärt. Der Text interessiert sich auffallend wenig für das Motiv.</p>
+      <p>Die Nacktheit ist kein nebensächliches Detail: Eduard wird nicht nur seiner Jacht, sondern auch seiner Würde beraubt. Gerade weil diese Szene ohne jede Vorbereitung erzählt wird, trifft sie so unvermittelt. Das Lied wechselt binnen Sekunden vom hoffnungsvollen Aufbruch zum ausgesprochen bösen Witz.</p>
+      <h3>Die kürzeste Vermisstenmeldung der Seefahrt</h3>
+      <p><strong>«Die Jacht noch da, der Edi fort.»</strong> Das klingt wie das komplette Ergebnis einer behördlichen Untersuchung in sieben Wörtern. Das Schiff ist noch vorhanden, aber sein frischgebackener Besitzer nicht mehr an Bord. Anschliessend verschwindet die Jacht mit der «Meute», während Eduard im Wasser zurückbleibt. Mehr Erklärung gibt es nicht.</p>
+      <p>Die Zeile <strong>«Der Edi treibt vielleicht noch heute»</strong> macht aus einer lebensgefährlichen Situation eine schrecklich beiläufige Fortsetzungsgeschichte. Das «vielleicht» ist dabei entscheidend: Es wird weder sein Tod noch seine Rettung bestätigt. Eduard könnte noch treiben. Er könnte auch längst etwas anderes tun. Der Erzähler will sich offenbar nicht festlegen.</p>
+      <h3>Wenn der Name dem Reim über Bord folgt</h3>
+      <p>Ein besonders schöner Unsinn steckt in Eduards wechselndem Namen. Zuerst ist er noch der ordentliche <em>Eduard</em>, dann wird er für den Reim auf <em>Bord</em> zu <strong>Eduord</strong>. Später folgen <strong>Eduärd</strong> passend zu <em>erfährt</em> und <strong>Eduörd</strong> passend zu <em>stört</em>. Die Geschichte wird immer absurder, und sogar der Name des Unglücksraben muss sich den Reimen beugen. Die Aussprache wird wichtiger als die Identität des Vermissten.</p>
+      <h3>Das eigentliche Motiv kommt ganz zum Schluss – vielleicht</h3>
+      <p>Erst die letzte Zeile wirft eine völlig neue Frage auf: Warum stört Eduard <strong>«bei Firmenfeiern nicht mehr»</strong>? War der Mann ein lästiger Arbeitskollege? Waren die Leute auf der Jacht seine Kollegen? Das Lied beantwortet nichts davon. Es deutet lediglich an, dass zumindest irgendjemand sein Verschwinden als soziale Erleichterung empfindet.</p>
+      <p>Das ist die stärkste Gemeinheit des Textes: Eine mögliche Tragödie wird nicht mit Anteilnahme abgeschlossen, sondern mit einer beiläufigen Bemerkung aus dem Betriebsalltag. So verwandelt sich die grosse Fahrt eines Mannes, der sich einen Traum erfüllt, in eine Art makabres Firmenfestprotokoll.</p>
+      <p><strong>Die Pointe:</strong> Das Lied erklärt fast nichts, aber jede Lücke macht es schwärzer. Die Geschichte ist schnell erzählt; die Fragen bleiben zurück. Vor allem eine: Wer fährt eigentlich jetzt mit Eduards Jacht herum?</p>
+      <p class="fictitious">Amtlicher Befund: Jacht vorhanden. Eigentümer abwesend. Zweck des Betriebsausflugs weiterhin ungeklärt.</p>
+    </section>
+
+    <section class="panel glossary-panel" aria-labelledby="notes-title">
+      <p class="eyebrow">Wissenswertes und völlig Unnötiges</p>
+      <h2 id="notes-title">Randbemerkungen</h2>
+      <div class="glossary-entry"><h3>Eduard, Edi, Eduord, Eduärd, Eduörd</h3><p>Eduard ist ein gewöhnlicher Vorname, <em>Edi</em> eine vertrauliche Kurzform. Die übrigen Varianten wurden offenbar eigens für dieses Lied in den Dienst der Reimordnung gestellt. Eine einheitliche Schreibweise ist auf hoher See nicht garantiert.</p></div>
+      <div class="glossary-entry"><h3>Jacht</h3><p>Die Schreibweise <em>Jacht</em> ist im Deutschen korrekt; auch <em>Yacht</em> wird verwendet. Ein solches Boot zu besitzen, ist allerdings keine Garantie dafür, dass man die erste Fahrt auch an Bord beendet.</p></div>
+      <div class="glossary-entry"><h3>«Yo-ho-ho» und «Harr, harr, harr»</h3><p>Beides ruft sofort die klischeehafte Welt der Seeräuber auf. Gerade der Kontrast zum modernen Privatboot und zur später erwähnten Firmenfeier macht die Szenerie absurd. Eine nautische Fachausbildung lässt sich daraus nicht ableiten.</p></div>
+      <div class="glossary-entry"><h3>Über Bord gehen</h3><p>Wer über Bord geht, gelangt vom Schiff ins Wasser. Im Text geschieht das nicht durch einen Unfall: <strong>Eduard wird geworfen.</strong> Die Verantwortlichen bleiben namenlos, die Umstände unaufgeklärt.</p></div>
+      <div class="glossary-entry"><h3>«Der Edi treibt vielleicht noch heute»</h3><p>Der Satz lässt Eduards Schicksal offen. Dass er im Wasser treibt, ist erzählt; wie lange er dort bleibt und ob er gerettet wird, nicht. Das ungerührte «vielleicht» ist Teil des schwarzen Humors.</p></div>
+      <div class="glossary-entry"><h3>Die Meute</h3><p>Eine abwertende oder scherzhafte Bezeichnung für eine Gruppe von Menschen. Im Lied segelt diese Gruppe mit der Jacht davon. Ob es sich um Piraten, Besatzung oder Arbeitskollegen handelt, wird nicht gesagt.</p></div>
+      <div class="glossary-entry"><h3>Firmenfeiern</h3><p>Dieser völlig unerwartete Begriff verlegt den Schluss vom Piratenabenteuer in die Welt der Arbeitskollegen. Dass Eduard bei solchen Feiern «nicht mehr stört», lässt Raum für eine böse Vermutung, aber kein gesichertes Motiv.</p></div>
+      <div class="glossary-entry"><h3>Käpt’n Narbenwarz und seine blauen Matrosen</h3><p>So nennt das Cover die vermeintliche Seemannskapelle. Eine hübsche Maskerade für das maritime Abenteuer – im Farbenschwarz-Archiv bleibt «Eduard» natürlich weiterhin ein Farbenschwarz-Lied. Die Identität der Besatzung ist dadurch nicht geklärt.</p></div>
+      <div class="funkprobe">
+        <button type="button" id="funk-button" aria-expanded="false" aria-controls="funk-antwort">Vermisstenmeldung auf See öffnen ⚓</button>
+        <p class="funkantwort" id="funk-antwort" role="status">SEEFUNK · EILT NICHT: Gesucht wird Eduard. Gefunden wurde lediglich eine Jacht mit hervorragender Auslastung. Bekleidung und genaue Personalverhältnisse unbekannt.</p>
+      </div>
+    </section>
+  </div>
+</div></main>
+<div class="page-bottom"><div class="wrap"><nav class="pager" aria-label="Nachbarlieder im Archiv">
+  <a href="../des-baenkelsaengers-moritat/"><small>← Vorheriges Lied</small>Des Bänkelsängers Moritat</a>
+  <a href="../es-ist-so-schoen-ein-moench-zu-sein/"><small>Nächstes Lied →</small>Es ist so schön, ein Mönch zu sein</a>
+</nav></div></div>
 <footer class="foot"><div class="wrap">© <span id="year">2026</span> Farbenschwarz · Sämtliche Rechte vorbehalten. Sämtliche Pflichten höflich abgelehnt. <a href="../../">Zur Startseite ↑</a></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const funkButton=document.getElementById('funk-button');
+const funkAntwort=document.getElementById('funk-antwort');
+funkButton.addEventListener('click',()=>{const shown=funkAntwort.classList.toggle('open');funkButton.setAttribute('aria-expanded',String(shown));});
+</script>
 </body>
 </html>
