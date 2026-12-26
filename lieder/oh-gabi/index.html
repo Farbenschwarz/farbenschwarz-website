@@ -5,17 +5,228 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0a0c">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Oh Gabi! von Farbenschwarz: Eigene Liedseite im Farbenschwarz-Archiv. Text und Hintergrundinformationen folgen.">
-<meta name="robots" content="noindex,follow">
+<meta name="description" content="Oh Gabi! von Farbenschwarz: vollständiger Liedtext, satirische Analyse der verhängnisvollen Blumenstand-Romanze, Randbemerkungen sowie Spotify- und YouTube-Links.">
+<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://farbenschwarz.ch/lieder/oh-gabi/">
-<title>Oh Gabi! | Farbenschwarz</title>
+<meta property="og:type" content="article">
+<meta property="og:title" content="Oh Gabi! – Liedtext, Analyse und Randbemerkungen | Farbenschwarz">
+<meta property="og:description" content="Er liebt Gabi. Er liebt sie bedingungslos. Bis Laila auftaucht. Und Rudi. Und Bert.">
+<meta property="og:image" content="https://farbenschwarz.ch/cover-oh-gabi.webp">
+<title>Oh Gabi! – Liedtext &amp; Analyse | Farbenschwarz</title>
 <link rel="icon" href="../../favicon.png" type="image/png">
 <link rel="stylesheet" href="../archiv.css">
+<style>
+.lyricsbox{margin:37px 0 28px;max-width:850px}
+.lyric-block{margin:0 0 25px;padding:8px 0 20px;border-bottom:1px solid #ffffff18}
+.lyric-block:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.lyric-block .verse{white-space:pre-line;line-height:1.76;margin:0;color:#f5eee7;font-size:16px}
+.lyric-label{display:block;color:var(--cyan);font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:11px}
+.lyric-block.chorus{padding:18px 20px 16px;border:1px solid #81663a;border-left:4px solid var(--yellow);border-radius:4px;background:linear-gradient(105deg,#4b3a242e,transparent 82%)}
+.lyric-block.chorus .verse{color:#fff2d8}
+.lyric-block.chorus .lyric-label{color:var(--yellow)}
+.lyric-block.shift{border-left-color:var(--pink);background:linear-gradient(100deg,#fa168a12,transparent 86%)}
+.lyric-block.refrain-b{padding:17px 19px;border:1px solid #457c8e;border-left:4px solid var(--cyan);border-radius:4px;background:linear-gradient(105deg,#21bbf911,transparent 82%)}
+.lyric-block.refrain-b .verse{color:#daefff}
+.lyric-block.break{padding:18px 0;border-bottom:1px dashed #85737c}
+.lyric-block.break .verse{color:#ffb4d8;font-style:italic}
+.lyric-block.finale{padding:18px 20px;border:1px solid #aa577b;border-left:4px solid var(--pink);border-radius:4px;background:linear-gradient(105deg,#fa168a1c,transparent 80%)}
+.lyric-block.finale .verse{color:#ffe1ee}
+.storygrid{margin:0 0 67px;grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);gap:24px}
+.analysis-panel h2{font-size:clamp(28px,3.6vw,38px);line-height:1.16}
+.analysis-panel h3{font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.39;letter-spacing:0;margin:29px 0 11px;color:var(--yellow)}
+.analysis-panel p{line-height:1.85}
+.analysis-lead{font-size:15px!important;color:#f0dedf!important;line-height:1.82!important}
+.glossary-panel h2{font-size:clamp(27px,3.1vw,36px)}
+.glossary-entry{padding:0 0 15px;margin:0 0 17px;border-bottom:1px solid #ffffff1b}
+.glossary-entry:last-of-type{border-bottom:0}
+.glossary-entry h3{font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.4;margin:0 0 4px;color:#fff}
+.glossary-entry p{margin:5px 0 0;font-size:13px}
+.listen-buttons{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 4px}
+.listen-buttons .btn{min-width:150px}
+.audio-note{font-size:12px;color:#b4abad;line-height:1.65;margin:12px 0 0}
+.secret-note{border-top:1px dashed #6a5b65;padding-top:22px;margin-top:24px}
+.secret-note button{background:#271b25;border:1px dashed #aa8d72;border-radius:4px;color:var(--yellow);font:inherit;font-size:12px;font-weight:900;padding:10px 13px;cursor:pointer}
+.secret-note button:hover{background:#36232f}
+.secret-result{display:none;padding:14px 15px;border-left:3px solid var(--pink);background:#2c1a26;border-radius:3px;margin:13px 0 0!important;font-size:12px!important}
+.secret-result.open{display:block}
+@media(max-width:800px){.storygrid{grid-template-columns:1fr;gap:20px}}
+@media(max-width:620px){.listen-buttons{flex-direction:column}.listen-buttons .btn{width:100%}.lyric-block .verse{font-size:15px}.lyric-block.chorus,.lyric-block.finale,.lyric-block.refrain-b{padding-left:14px;padding-right:14px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MusicComposition", "name": "Oh Gabi!", "composer": {"@type": "MusicGroup", "name": "Farbenschwarz"}, "lyricist": {"@type": "MusicGroup", "name": "Farbenschwarz"}, "inLanguage": "de-CH", "url": "https://farbenschwarz.ch/lieder/oh-gabi/"}</script>
 </head>
 <body>
-<header class="sitehead"><div class="wrap headinner"><a class="brand" href="../../" aria-label="Farbenschwarz-Startseite"><span class="pink">F</span><span class="yellow">A</span><span class="cyan">R</span><span class="green">B</span><span class="yellow">EN</span><span class="white">SCHWARZ</span></a><nav class="headlinks" aria-label="Hauptnavigation"><a href="../../">Startseite</a><a href="../../lieder/">Liedarchiv</a></nav></div></header>
-<main><div class="wrap"><nav class="breadcrumbs" aria-label="Brotkrumen"><a href="../../">Startseite</a><span>›</span><a href="../">Liedarchiv</a><span>›</span>Oh Gabi!</nav><section class="song-hero"><div class="song-top"><div class="song-cover"><img src="../../cover-oh-gabi.webp" alt="Cover zu Oh Gabi!" width="900" height="900" loading="lazy"></div><div class="song-heading"><p class="kicker">Akte / Farbenschwarz / Oh Gabi!</p><span class="tag ">Akte in Vorbereitung</span><h1>Oh Gabi!</h1><p class="lead">Diese Akte wurde eröffnet. Das Beweismaterial befindet sich noch in Bearbeitung.</p><div class="song-actions"><a class="btn primary" href="https://open.spotify.com/intl-de/album/4ZVeCDI8CtLNPQPPoAUUgT?si=F2Dslap-RWGv4M-gcyQbhw" target="_blank" rel="noopener noreferrer">Auf Spotify anhören ↗</a><a class="btn cyan" href="https://www.youtube.com/watch?v=Btig3VsmPtE" target="_blank" rel="noopener noreferrer">Auf YouTube ansehen ↗</a></div></div></div></section><div class="storygrid"><section class="panel"><p class="eyebrow">Angebliche Entstehung</p><h2>Wie es dazu kam</h2><p class="placeholder">Hier entstehen Unwahrheiten zum Lied.</p><p>Die Entstehungsgeschichte wird ergänzt, sobald die zuständige Stelle ihre Fantasie ausreichend sortiert hat.</p></section><section class="panel"><p class="eyebrow">Wissenswertes und völlig Unnötiges</p><h2>Randbemerkungen</h2><p>Weitere Hintergründe, amtlich ungeprüfte Anmerkungen und kleine Blödeleien werden hier nachgereicht.</p><p>Bis dahin wird um das übliche Mass an Misstrauen gebeten.</p></section></div><section class="lyricsbox" aria-labelledby="lyrics-title"><p class="eyebrow">Das schriftliche Beweismaterial</p><h2 id="lyrics-title">Der Liedtext</h2><p class="lyricsnote">Noch nicht hinterlegt. Keine Sorge: Es wird nichts unterschlagen, nur aufgeschoben.</p></section></div></main><div class="page-bottom"><div class="wrap"><div class="pager"><a href="../lies-die-bibel/"><small>← Vorheriges Lied</small>Lies die Bibel</a><a href="../s-heidi/"><small>Nächstes Lied →</small>S’Heidi</a></div></div></div>
+<header class="sitehead"><div class="wrap headinner">
+  <a class="brand" href="../../" aria-label="Farbenschwarz – Startseite"><span class="pink">F</span><span class="yellow">A</span><span class="cyan">R</span><span class="green">B</span><span class="yellow">EN</span><span class="white">SCHWARZ</span></a>
+  <nav class="headlinks" aria-label="Hauptnavigation"><a href="../../">Startseite</a><a href="../">Liedarchiv</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="breadcrumbs" aria-label="Brotkrumen"><a href="../../">Startseite</a><span>›</span><a href="../">Liedarchiv</a><span>›</span>Oh Gabi!</nav>
+<section class="song-hero" aria-labelledby="song-title"><div class="song-top">
+  <div class="song-cover"><img src="../../cover-oh-gabi.webp" width="1254" height="1254" alt="Cover des Liedes Oh Gabi! von Farbenschwarz" loading="lazy"></div>
+  <div class="song-heading">
+    <p class="kicker">Akte / Farbenschwarz / Das Leben ist hart · Lied 04</p>
+    <span class="tag ready">Veröffentlicht · Im Liedarchiv</span>
+    <h1 id="song-title">Oh <span>Gabi!</span></h1>
+    <p class="lead">Jeden Mittwoch steht Gabi am Blumenstand. Ein Verehrer ist hoffnungslos verliebt – zumindest so lange, bis er die jüngere Laila ins Auge fasst. Eine Liebeserklärung mit erstaunlich vielen Hintertüren.</p>
+    <div class="listen-buttons" aria-label="Oh Gabi! anhören">
+      <a class="btn primary" href="https://open.spotify.com/intl-de/album/4ZVeCDI8CtLNPQPPoAUUgT" target="_blank" rel="noopener noreferrer" aria-label="Oh Gabi! auf Spotify öffnen">♫ Auf Spotify anhören ↗</a>
+      <a class="btn cyan" href="https://www.youtube.com/watch?v=Btig3VsmPtE" target="_blank" rel="noopener noreferrer" aria-label="Oh Gabi! auf YouTube öffnen">▶ Auf YouTube anhören ↗</a>
+    </div>
+    <p class="audio-note">Aus dem Album «Das Leben ist hart» · Track 04 · Laufzeit ca. 2:57 Minuten</p>
+    <div class="song-actions"><a class="btn" href="#lyrics-title">Liedtext lesen ↓</a><a class="btn" href="#analysis-title">Unter der Lupe ↓</a><a class="btn" href="#notes-title">Randbemerkungen ↓</a></div>
+  </div>
+</div></section>
+<section class="lyricsbox" aria-labelledby="lyrics-title">
+  <p class="eyebrow">Das schriftliche Beweismaterial</p>
+  <h2 id="lyrics-title">Der vollständige Liedtext</h2>
+  <p class="lyricsnote">Zeichensetzung und Gross-/Kleinschreibung geglättet. Gewollte Reime, Umgangssprache und sprachliche Verrenkungen bleiben erhalten.</p>
+<div class="lyric-block verse"><span class="lyric-label">Strophe 1</span><p class="verse">Jeden Mittwoch steht die Gabi am Strassenrand,
+unterm Sonnenschirm an ihrem Blumenstand.
+Wenn ich dort vorbeigeh am Blumenkraut,
+stelle ich mir vor, Gabi wäre meine Braut.</p></div>
+<div class="lyric-block chorus"><span class="lyric-label">Refrain 1</span><p class="verse">Oh Gabi (Gabi),
+an deinem Blumenstand!
+Oh Gabi (Gabi),
+du verdrehst mir den Verstand!
+Oh Gabi (Gabi),
+mit deinen Blümelein!
+Oh Gabi (Gabi),
+ich bin ja so allein!
+Oh Gabi (Gabi),
+ich bin in dich verliebt,
+denn es gibt ja nichts Schöneres,
+als dass es dich noch gibt.</p></div>
+<div class="lyric-block verse"><span class="lyric-label">Strophe 2</span><p class="verse">Die Zähne neu, die Gabi alt,
+ich bleibe treu in sie verknallt.
+Sie trägt ein Hörgerät, einen Schnurrbart hat sie auch.
+Ihre beiden Brüste hängen runter bis zum Bauch.</p></div>
+<div class="lyric-block chorus"><span class="lyric-label">Refrain 2</span><p class="verse">Oh Gabi (Gabi),
+an deinem Blumenstand!
+Oh Gabi (Gabi),
+du verdrehst mir den Verstand!
+Oh Gabi (Gabi),
+mit deinen Blümelein!
+Oh Gabi (Gabi),
+ich bin ja so allein!
+Oh Gabi (Gabi),
+ich bin in dich verliebt,
+denn es gibt ja nichts Schöneres,
+als dass es dich noch gibt.</p></div>
+<div class="lyric-block verse"><span class="lyric-label">Strophe 3</span><p class="verse">Ich kann ihr nicht gestehn, welch Gefühl ich hab.
+Das wäre mir zu peinlich, denn ich bin ein junger Knab.
+Seit über fünfzig Sommern verkauft sie ihr Gesteck.
+Die Zeit wird überschaubar, bis man eingräbt sie im Dreck.</p></div>
+<div class="lyric-block chorus shift"><span class="lyric-label">Refrain 3 · erste Trübung</span><p class="verse">Oh Gabi (Gabi),
+an deinem Blumenstand!
+Oh Gabi (Gabi),
+du verdrehst mir den Verstand!
+Oh Gabi (Gabi),
+mit deinen Blümelein!
+Oh Gabi (Gabi),
+ich bin ja so allein!
+Oh Gabi (Gabi),
+ich bin in dich verliebt.
+Ich mach mir wenig Hoffnung, weil es dich bald nicht mehr gibt.</p></div>
+<div class="lyric-block break"><span class="lyric-label">Zwischenspiel</span><p class="verse">Oh Gabi, oh Gabi, oh Gabi, oh Gabi, oh Gabi, oh Gabi!</p></div>
+<div class="lyric-block verse"><span class="lyric-label">Strophe 4 · die Offenbarung</span><p class="verse">Die Gabi hätt ich lieber, wenn sie jünger wär.
+Doch ein junges Ding zu kriegen fällt mir so schwer.
+Wollte mich die Laila aus dem Buchverleih,
+ginge mir die Gabi am Arschgeweih vorbei.</p></div>
+<div class="lyric-block refrain-b"><span class="lyric-label">Zwischenrefrain · Laila und andere</span><p class="verse">Oh Laila (Laila),
+in deinem Buchverleih!
+Oh Laila (Laila),
+ich leihe allerlei!
+Oh Laila (Laila),
+mit deinen Lexika!
+Oh Anna, oh Rita oder Jessica!
+Oh Erna, oh Carla, die Liste ist nicht kurz.
+Die Mittelfinger zeigen mir, ich bin ihnen schnurz.</p></div>
+<div class="lyric-block chorus"><span class="lyric-label">Refrain 4 · zurück zu Gabi</span><p class="verse">Oh Gabi (Gabi),
+an deinem Blumenstand!
+Oh Gabi (Gabi),
+du verdrehst mir den Verstand!
+Oh Gabi (Gabi),
+mit deinen Blümelein!
+Oh Gabi (Gabi),
+ich bin ja so allein!
+Oh Gabi (Gabi),
+ich bin in dich verliebt,
+weil es keine Schönere in meinem Leben gibt.</p></div>
+<div class="lyric-block finale"><span class="lyric-label">Schlussrefrain · der letzte Ausweg</span><p class="verse">Oh Gabi (Gabi),
+an deinem Blumenstand!
+Oh Gabi (Gabi),
+du verdrehst mir den Verstand!
+Oh Gabi (Gabi),
+die Zeit ist es nicht wert.
+Du sagst, du liebst den Rudi,
+drum nehm ich halt den Bert.</p></div>
+</section>
+<div class="storygrid">
+<section class="panel analysis-panel" aria-labelledby="analysis-title">
+  <p class="eyebrow">Unter der Lupe · Die grosse Liebe mit Rückgaberecht</p>
+  <h2 id="analysis-title">Ein Blumenstrauss voller Vorbehalte</h2>
+  <p class="analysis-lead">Was als unschuldiges Schwärmen am Blumenstand beginnt, wird zur Abrechnung mit romantischer Selbsttäuschung. Der Sänger findet Gabi einzigartig – solange niemand Besseres verfügbar ist. Die Pointe erzählt viel mehr über ihn als über sie.</p>
+<h3>1. Mittwoch ist der schönste Tag</h3>
+<p>Das Lied beginnt wie eine ganz gewöhnliche kleine Liebesgeschichte. Jeden Mittwoch steht Gabi an ihrem Blumenstand. Der Erzähler geht vorbei, sieht sie unter dem Sonnenschirm und träumt bereits von der Hochzeit. Der Ort ist alltäglich, fast rührend konkret: kein Schloss, kein Sonnenuntergang, sondern ein Verkaufsstand am Strassenrand. Gerade diese Bescheidenheit macht die Szene zunächst glaubwürdig.</p>
+<p>Doch schon das «Blumenkraut» klingt weniger nach dichterischer Empfindsamkeit als nach jemandem, der mit der floristischen Fachsprache nicht ganz vertraut ist. Er liebt das Bild, das er sich von Gabi macht. Ob er Gabi selbst überhaupt kennt, erfahren wir nicht. Aus einem regelmässigen Vorbeigehen wird in seinem Kopf eine Beziehung, die es in der Wirklichkeit noch gar nicht gibt.</p>
+<h3>2. Der Refrain verteilt die Gefühle grosszügig</h3>
+<p>«Oh Gabi (Gabi)» ist bewusst einfach gebaut. Name, Echo, Blumenstand, Liebesbeteuerung – alles ist sofort wiedererkennbar. Die Antwortstimme in Klammern verwandelt ein einsames Schwärmen in etwas, das nach gemeinschaftlichem Mitsingen klingt. Die Musik kann dadurch Nähe und Vertrautheit erzeugen, obwohl Gabi im Lied selbst noch keinen einzigen Satz gesprochen hat.</p>
+<p>Das ist die erste kleine Täuschung. Der Sänger behauptet, sein Gegenüber drehe ihm den Verstand, und der Refrain liefert gleich den passenden Ohrwurm dazu. Das Publikum kann begeistert «Gabi!» rufen. Ausgerechnet die Person, um die sich alles dreht, bleibt dabei zunächst stumm.</p>
+<h3>3. «Die Zähne neu, die Gabi alt»</h3>
+<p>In der zweiten Strophe zerlegt der Erzähler sein eigenes romantisches Idealbild. Er zählt Hörgerät, Schnurrbart und hängende Brüste auf, als müsse er eine besonders schonungslose Warenbeschreibung verfassen. Der Witz entsteht aus dem Zusammenprall von überschwänglicher Liebessprache und einer geradezu taktlosen körperlichen Inventur.</p>
+<p>Entscheidend ist, <em>wer</em> diese Beschreibung liefert. Das Lied lässt uns nicht von aussen über eine ältere Frau urteilen; es lässt einen Verehrer sprechen, der sich selbst für treu und liebevoll hält, während er die angebliche Angebetete herabsetzt. Die Komik trifft daher vor allem seine fehlende Sensibilität. Sein «Ich bleibe treu» bekommt von Zeile zu Zeile mehr Beigeschmack.</p>
+<h3>4. Der junge Knab und die fünfzig Sommer</h3>
+<p>Der Erzähler nennt sich einen «jungen Knab», Gabi verkauft hingegen seit über fünfzig Sommern Blumen. Wie jung der Mann tatsächlich ist, sagt der Text nicht; «jung» könnte ebenso gut Teil seines Wunschbilds sein. Die Formulierung stellt auf jeden Fall einen grossen Altersunterschied aus, ohne eine konkrete Zahl zu liefern.</p>
+<p>Statt sich über sein Geständnis den Kopf zu zerbrechen, denkt er bald über Gabis verbleibende Lebenszeit nach. «Bis man eingräbt sie im Dreck» ist absichtlich grob. Der Blumenstand bringt die Bilder von Gesteck und Grab schon mit; die Romantik rutscht plötzlich in Bestattungslogistik. Der Satz erzählt damit mehr über seinen Takt als über Gabis Zukunft.</p>
+<h3>5. Ein Refrain wird umgeschrieben</h3>
+<p>Die entscheidende erste Veränderung ist winzig: Aus dem glücklichen «als dass es dich noch gibt» wird «weil es dich bald nicht mehr gibt». Die Melodie und die vertraute Rufstruktur können gleich bleiben, während die Aussicht des Erzählers immer trostloser wird. Er hat keine Beziehung und trauert bereits um deren mögliches Ende.</p>
+<p>Der Refrain, eben noch ein Liebesbeweis, wird zur Rechnung mit Ablaufdatum. Das ist makaber, aber dramaturgisch sauber: Die Geschichte verschärft ihre eigene Grundidee, statt einfach einen neuen Witz anzuhängen.</p>
+<h3>6. Die eigentliche Liebeserklärung kommt zu spät</h3>
+<p>Dann fällt der Satz, der alles Vorherige neu beleuchtet: «Die Gabi hätt ich lieber, wenn sie jünger wär.» Bisher konnte man glauben, der Erzähler liebe Gabi trotz seiner unhöflichen Beschreibungen. Jetzt erfahren wir, dass er sie am liebsten anders hätte. Noch schlimmer: Gabi scheint überhaupt nur deshalb die Auserwählte zu sein, weil der Mann bei den jüngeren Frauen wenig Erfolg hat.</p>
+<p>Mit «Wollte mich die Laila aus dem Buchverleih» ist die bedingungslose Liebe erledigt. Es ist nicht Gabis Unersetzlichkeit, die den Sänger an ihr hält, sondern die mangelnde Auswahl. Die Geschichte macht ihren romantischen Helden Schritt für Schritt selbst zum Gegenbeweis seiner eigenen Liebeserklärung.</p>
+<h3>7. Von Gabi zu Laila – und zur ganzen Liste</h3>
+<p>Das Lied gönnt dem Erzähler einen eigenen Laila-Refrain. Die Struktur bleibt fast identisch: Aus Blumen werden Bücher, aus «Blümelein» werden «Lexika». Damit wird hörbar, wie austauschbar die angeblich einmalige Angebetete ist. Der Mann braucht keine neue Gefühlswelt, nur einen neuen Namen, der in den Refrain passt.</p>
+<p>Dann purzeln Anna, Rita, Jessica, Erna und Carla herein. Was wie eine grosszügige Auswahl klingt, erweist sich als Protokoll lauter Absagen. Die ausgestreckten Mittelfinger sind keine romantische Geste, aber immerhin eine verständliche Rückmeldung. Hier bekommt erstmals die Aussenwelt eine sichtbare Antwort auf die Selbstdarstellung des Sängers.</p>
+<h3>8. Die Musik als Komplizin der Selbsttäuschung</h3>
+<p>Die Aufnahme dauert knapp drei Minuten. Ihr dramaturgischer Motor ist die wiederkehrende, unkomplizierte Refrainform, mit dem namentlichen «Oh Gabi»-Ruf als Wiedererkennungssignal. Strophen liefern neue Informationen, der Refrain verpackt sie wieder in dieselbe vertraute Liebespose. Auch beim Wechsel zu «Oh Laila» bleibt dieses Prinzip erhalten.</p>
+<p>So funktioniert die musikalische Satire nicht durch einen Bruch in der Stimmung, sondern durch Wiederholung: Was zu Beginn nach einem harmlosen Liebeslied aussieht, wird mit jeder Rückkehr des Refrains unhaltbarer. Die Form ist verlässlich, nur der Mensch darin nicht. Die komische Wirkung entsteht gerade daraus, dass sich die gefällige Liebesliedmechanik durch die Enthüllungen nicht beeindrucken lässt.</p>
+<h3>9. Die Rückkehr zu Gabi: Treue aus Mangel an Optionen</h3>
+<p>Nach der abgewiesenen Kandidatinnenparade wendet sich der Sänger wieder Gabi zu und behauptet, es gebe keine Schönere in seinem Leben. Wörtlich betrachtet könnte das sogar stimmen – die anderen wollen ja nichts von ihm wissen. Als Liebesbeweis taugt der Satz trotzdem kaum noch. Wer eben noch die jüngere Laila vorgezogen hätte, kann sich nicht einfach mit einer Wiederholung des Refrains rehabilitieren.</p>
+<p>Das Lied nutzt hier die Erinnerung des Publikums. Wir hören denselben Schwur wie zu Beginn, verstehen aber etwas anderes darunter: nicht Beständigkeit, sondern Rückzug auf die vermeintlich letzte Möglichkeit. Genau deshalb ist der Schluss noch nötig.</p>
+<h3>10. Rudi, Bert und der Zusammenbruch des grossen Gefühls</h3>
+<p>Erst ganz zum Schluss spricht Gabi gewissermassen zurück: Sie liebt Rudi. Das ist die simpelste, aber folgenreichste Information des ganzen Liedes. Der Sänger hat über sie fantasiert, sie kommentiert, betrauert, ersetzt und wieder zurückgeholt – ohne je zu fragen, was <em>sie</em> möchte. Ihre Antwort beendet diese Einseitigkeit mit einem einzigen Namen.</p>
+<p>«Drum nehm ich halt den Bert» ist der letzte Haken. Wer Bert ist und was daraus wird, bleibt offen. Das Lied erklärt keine neue Identität des Erzählers; es zeigt nur, wie rasch der grosse Liebesschwur in eine pragmatische Ersatzlösung umkippt. Nach Blumenstand, Buchverleih und Kandidatinnenliste ist nun offenbar jeder Ausgang willkommen, bei dem er nicht allein bleiben muss.</p>
+<p><strong>Das eigentliche Thema ist deshalb weniger eine unerfüllte Liebe als die Verwechslung von Verliebtsein und Anspruchsdenken.</strong> Der Erzähler will nicht so sehr Gabi verstehen, wie unbedingt eine Person haben, die seinen Refrain rechtfertigt. Der Song lacht über die verzweifelte Romantik eines Mannes, der nie merkt, dass andere Menschen auch einen eigenen Willen besitzen.</p>
+</section>
+<section class="panel glossary-panel" aria-labelledby="notes-title">
+  <p class="eyebrow">Wissenswertes und bedingt Notwendiges</p>
+  <h2 id="notes-title">Randbemerkungen</h2>
+  <p class="fictitious">Diese Liebesgeschichte ist eine Satire. Die Figuren sind Teil des Liedes; psychologische Deutungen sind Lesarten, keine Diagnosen und keine Biografien.</p>
+<div class="glossary-entry"><h3>Der Mittwoch</h3><p>Gabi steht nur mittwochs am Strassenrand. Aus diesem kleinen Wochenritual wächst im Kopf des Erzählers eine ganze Liebesgeschichte – ohne einen einzigen belegten gemeinsamen Termin.</p></div>
+<div class="glossary-entry"><h3>Blumenstand und «Blumenkraut»</h3><p>Ein Blumenstand ist ein Verkaufsort für Blumen oder Gestecke. «Blumenkraut» ist dagegen keine präzise floristische Bezeichnung; im Lied klingt es absichtlich unbeholfen und passt zum überforderten Verehrer.</p></div>
+<div class="glossary-entry"><h3>Blümelein</h3><p>Die Verkleinerungsform macht den Refrain besonders süsslich. Sie erinnert an schlichte, volkstümliche Liebeslied-Sprache und bildet einen umso stärkeren Gegensatz zur derben Strophe danach.</p></div>
+<div class="glossary-entry"><h3>«Die Zähne neu, die Gabi alt»</h3><p>Der Satz spielt mit zwei entgegengesetzten Zeitangaben. Er lässt an Zahnersatz denken, schreibt aber nicht ausdrücklich vor, welche Zähne Gabi tatsächlich hat.</p></div>
+<div class="glossary-entry"><h3>Hörgerät</h3><p>Ein Hörgerät unterstützt das Hören. Dass jemand eines trägt, sagt für sich genommen nichts über Attraktivität, Beziehungsfähigkeit oder Persönlichkeit aus. Komisch ist hier die taktlose Sichtweise des Sängers.</p></div>
+<div class="glossary-entry"><h3>«Junger Knab»</h3><p>«Knab» ist eine verkürzte, altertümlich wirkende Form von «Knabe». Das klingt betont unschuldig und steht im Kontrast zu den unverblümten körperlichen Kommentaren des Erzählers.</p></div>
+<div class="glossary-entry"><h3>«Fünfzig Sommer»</h3><p>Eine poetische Zeitangabe für mehr als fünfzig Jahre. Sie beschreibt die Dauer von Gabis Tätigkeit am Stand; ihr genaues Alter lässt sich daraus nicht berechnen.</p></div>
+<div class="glossary-entry"><h3>Gesteck und Grab</h3><p>Ein «Gesteck» kann eine dekorative Blumenarbeit sein, auch für Traueranlässe. Das Lied verbindet den Blumenverkauf mit dem Gedanken an eine Beerdigung und holt so den Tod in den harmlosen Wochenmarkt.</p></div>
+<div class="glossary-entry"><h3>Arschgeweih</h3><p>Umgangssprachlich für eine Tätowierung am unteren Rücken. «Am Arschgeweih vorbeigehen» ist hier eine bewusst schräge Verdrehung von «jemandem am Arsch vorbeigehen», also völlig gleichgültig sein.</p></div>
+<div class="glossary-entry"><h3>Buchverleih und Lexika</h3><p>«Buchverleih» ist eine ungebräuchlichere Bezeichnung für die Ausleihe von Büchern. «Lexika» sind Nachschlagewerke – ideal, um aus dem «Blümelein»-Refrain einen ähnlich ungelenken Buchrefrain zu machen.</p></div>
+<div class="glossary-entry"><h3>Die Mittelfinger</h3><p>Die emporgestreckten Mittelfinger sind eine unmissverständliche Ablehnung. Dass der Sänger gleich mehrere davon erhält, liefert eine deutlichere Auskunft über seine Wirkung als seine eigenen Liebesschwüre.</p></div>
+<div class="glossary-entry"><h3>Rudi</h3><p>Der Name taucht erst im Schlussrefrain auf. Mehr wissen wir nicht über ihn – ausser der einzigen für die Geschichte entscheidenden Tatsache: Gabi liebt ihn.</p></div>
+<div class="glossary-entry"><h3>Bert</h3><p>Bert erscheint als letzter möglicher Ausweg des Erzählers. Über die Beziehung oder Berts Einverständnis sagt das Lied nichts. Die Pointe funktioniert gerade durch diese radikale Kürze.</p></div>
+<div class="glossary-entry"><h3>Was Gabi eigentlich will</h3><p>Das Lied zeigt Gabi lange nur aus der Perspektive des Mannes. Erst die Nachricht über Rudi macht deutlich, dass sie ein selbstbestimmter Mensch und kein frei verfügbares Objekt seiner Liebesfantasie ist.</p></div>
+<div class="secret-note">
+  <button type="button" id="love-report-button" aria-controls="love-report" aria-expanded="false">Geheime Liebesakte öffnen ✿</button>
+  <p id="love-report" class="secret-result" role="status"><strong>Amt für unerwiderte Zuneigung · Schlussverfügung:</strong> Antragsteller erklärt Gabi zur einzigen Liebe seines Lebens. Ersatzanträge auf Laila, Anna, Rita, Jessica, Erna und Carla wurden abgewiesen. Gabi ist mit Rudi liiert. Über Berts Zustimmung liegen keine Akten vor. Der Blumenstand bleibt von der Behörde unbeanstandet.</p>
+</div>
+</section>
+</div>
+</div></main>
+<div class="page-bottom"><div class="wrap"><div class="pager"><a href="../lies-die-bibel/"><small>← Weitere Liedakte</small>Lies die Bibel</a><a href="../sorry-total/"><small>Weitere Liedakte →</small>Sorry total</a></div></div></div>
 <footer class="foot"><div class="wrap">© <span id="year">2026</span> Farbenschwarz · Sämtliche Rechte vorbehalten. Sämtliche Pflichten höflich abgelehnt. <a href="../../">Zur Startseite ↑</a></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body>
-</html>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+(()=>{const b=document.getElementById('love-report-button');const p=document.getElementById('love-report');b.addEventListener('click',()=>{const expanded=p.classList.toggle('open');b.setAttribute('aria-expanded',String(expanded));});})();
+</script>
+</body></html>
