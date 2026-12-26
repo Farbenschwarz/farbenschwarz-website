@@ -76,7 +76,7 @@
     .platform .symbol{font-size:23px;line-height:1;color:var(--cyan)}
     .platform strong{display:block;font-size:15px;line-height:1.2}
     .platform small{display:block;color:#c4c1c0;font-size:10px;margin-top:6px}
-    /* ALBUMVORSCHAU: Das Leben ist hart */
+    /* Das Leben ist hart – veröffentlichtes Album */
     .album{padding:80px 0 85px;border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);background:radial-gradient(ellipse at 22% 20%,rgba(167,30,26,.17),transparent 46%),linear-gradient(145deg,#130e11 0%,#0d0c10 65%,#100d0e 100%)}
     .album-heading{margin-bottom:32px}
     .album-feature{display:grid;grid-template-columns:minmax(0,.87fr) minmax(0,1.13fr);align-items:start;gap:43px}
@@ -98,6 +98,12 @@
     .album-tracklist{list-style:none;counter-reset:albumtrack;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(7,auto);grid-auto-flow:column;gap:0 32px;margin:0;padding:0}
     .album-tracklist li{counter-increment:albumtrack;display:grid;grid-template-columns:30px minmax(0,1fr);gap:9px;align-items:baseline;border-bottom:1px solid #ffffff1b;padding:10px 0;font-size:14px;line-height:1.45;font-weight:700;color:#f0e8e4;min-width:0}
     .album-tracklist li::before{content:counter(albumtrack, decimal-leading-zero);color:var(--pink);font-size:11px;font-weight:900;letter-spacing:1px;font-variant-numeric:tabular-nums}
+    .album-tracklist a{display:inline;min-width:0;color:inherit;text-decoration:none;border-radius:2px;transition:color .2s,text-decoration-color .2s}
+    .album-tracklist a::after{content:" ↗";color:var(--cyan);font-size:12px;white-space:nowrap;opacity:.85}
+    .album-tracklist a:hover,.album-tracklist a:focus-visible{color:var(--yellow);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+    .album-tracklist a:focus-visible{outline:2px solid var(--yellow);outline-offset:4px}
+    .album-actions{margin:20px 0 17px}
+    .album-actions .btn{min-height:44px;gap:10px}
     @media(max-width:850px){.album-feature{gap:26px}.album-track-panel{padding:23px 22px}.album-tracklist{gap:0 20px}}
     @media(max-width:650px){.album{padding:55px 0}.album-feature{grid-template-columns:1fr;gap:26px}.album-cover{max-width:500px;margin:0 auto}.album-copy h2{font-size:clamp(41px,10vw,60px)}.album-track-panel{margin-top:32px;padding:20px 18px}.album-track-head{display:block}.album-track-head p{margin-top:7px;text-align:left}.album-tracklist{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row}.album-tracklist li{padding:9px 0}}
     .about{padding:73px 0 80px}
@@ -122,7 +128,7 @@
     @media(max-width:370px){.nav a[href="#musik"]{display:none}.covers{grid-template-columns:1fr 1fr}.brand{font-size:18px}.album-year{display:none}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 
-    /* NEUHEITEN / Stand November 2026 */
+    /* NEUHEITEN / Stand Dezember 2026 */
     .news-section{background:linear-gradient(165deg,#171216 0%,#101115 65%,#0a0a0c 100%);border-bottom:1px solid var(--edge)}
     .release{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:40px;align-items:start}
     .release-art{position:relative;max-width:500px}
@@ -183,7 +189,7 @@
     <section class="section news-section" id="aktuell" aria-labelledby="news-heading">
       <div class="wrap">
         <div class="section-head">
-          <div><p class="section-index">Neuheiten</p><h2 id="news-heading">Ab dem Weihnachtstag <span>in der Krippe</span></h2></div>
+          <div><p class="section-index">Neuheiten</p><h2 id="news-heading">Seit dem Weihnachtstag <span>in der Krippe</span></h2></div>
           <p class="section-note">Dreizehn Lieder. Zweiundvierzig Minuten. Kein Anspruch auf Erlösung.</p>
         </div>
 
@@ -191,33 +197,37 @@
           <div class="album-feature">
           <figure class="album-cover">
             <img src="album-das-leben-ist-hart.webp" width="1000" height="1000" loading="lazy" alt="Neues Albumcover Das Leben ist hart von Farbenschwarz">
-            <span class="album-stamp">Album · 25.12.2026</span>
+            <span class="album-stamp">Jetzt veröffentlicht</span>
           </figure>
           <div class="album-copy">
             <h2 id="album-title">Das Leben ist <span>hart.</span></h2>
-            <div class="album-meta"><span>13 Lieder</span><span>42:00 Minuten</span><span>Ab 25.12.2026</span></div>
+            <div class="album-meta"><span>13 Lieder</span><span>42:00 Minuten</span><span>Seit 25.12.2026</span></div>
             <p class="album-lead">Dreizehn Lieder. Zweiundvierzig Minuten. Und kein einziger vernünftiger Grund, warum das alles passieren musste.</p>
             <p>Farbenschwarz nimmt Sie/dich/Pudel mit auf eine musikalische Achterbahnfahrt ohne Sicherheitsbügel. Zunächst scheint die Welt noch in Ordnung – und zwar 13 Sekunden lang. Dann wird gepredigt, gehuldigt, geliebt, gestorben, gelitten, getrunken ...</p>
             <p>Sicher ist nur: <strong>Hören vergeudet Lebenszeit.</strong></p>
-            <p class="album-small">Kaum mehr aufzuhalten: ab 25.12.2026 auf allen Streamingdiensten. Physisch nicht zu kaufen – immerhin! <button class="paw paw-next" type="button" data-easter="album" aria-label="Kleines Geheimnis beim Album entdecken" title="Das sieht verdächtig aus">✣</button></p>
+            <div class="actions album-actions">
+              <a class="btn primary" href="https://open.spotify.com/intl-de/album/1kYuOJxweepOn4MtpElHUk" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart direkt auf Spotify anhören">Album auf Spotify anhören ↗</a>
+              <a class="btn" href="#album-tracklist">Zu den 13 Liedakten ↓</a>
+            </div>
+            <p class="album-small">Kaum mehr aufzuhalten: seit 25.12.2026 auf den Streamingdiensten. Physisch nicht zu kaufen – immerhin! <button class="paw paw-next" type="button" data-easter="album" aria-label="Kleines Geheimnis beim Album entdecken" title="Das sieht verdächtig aus">✣</button></p>
           </div>
         </div>
           <div class="album-track-panel">
-          <div class="album-track-head"><h3>Die Trackliste</h3><p>Die komplette Reise. Umtausch ausgeschlossen.</p></div>
-          <ol class="album-tracklist">
-            <li>Im Anfang</li>
-            <li>Lies die Bibel</li>
-            <li>Halleluja, schöner Morgen</li>
-            <li>Oh Gabi!</li>
-            <li>Der Parfümeur</li>
-            <li>Briefmarkensammlung</li>
-            <li>Colorado River</li>
-            <li>Des Bänkelsängers Moritat</li>
-            <li>Sorry total</li>
-            <li>Es ist so schön, ein Mönch zu sein</li>
-            <li>Christendrill</li>
-            <li>Das Leben ist hart</li>
-            <li>Himmel auf Erden</li>
+          <div class="album-track-head"><h3>Die Trackliste</h3><p>Jeder Titel führt zu seiner Akte. Umtausch ausgeschlossen.</p></div>
+          <ol class="album-tracklist" id="album-tracklist">
+            <li><a href="lieder/im-anfang/" aria-label="Im Anfang – Liedtext, Analyse und Hintergründe">Im Anfang</a></li>
+            <li><a href="lieder/lies-die-bibel/" aria-label="Lies die Bibel – Liedtext, Analyse und Hintergründe">Lies die Bibel</a></li>
+            <li><a href="lieder/halleluja-schoener-morgen/" aria-label="Halleluja, schöner Morgen – Liedtext, Analyse und Hintergründe">Halleluja, schöner Morgen</a></li>
+            <li><a href="lieder/oh-gabi/" aria-label="Oh Gabi! – Liedtext, Analyse und Hintergründe">Oh Gabi!</a></li>
+            <li><a href="lieder/der-parfuemeur/" aria-label="Der Parfümeur – Liedtext, Analyse und Hintergründe">Der Parfümeur</a></li>
+            <li><a href="lieder/briefmarkensammlung/" aria-label="Briefmarkensammlung – Liedtext, Analyse und Hintergründe">Briefmarkensammlung</a></li>
+            <li><a href="lieder/colorado-river/" aria-label="Colorado River – Liedtext, Analyse und Hintergründe">Colorado River</a></li>
+            <li><a href="lieder/des-baenkelsaengers-moritat/" aria-label="Des Bänkelsängers Moritat – Liedtext, Analyse und Hintergründe">Des Bänkelsängers Moritat</a></li>
+            <li><a href="lieder/sorry-total/" aria-label="Sorry total – Liedtext, Analyse und Hintergründe">Sorry total</a></li>
+            <li><a href="lieder/es-ist-so-schoen-ein-moench-zu-sein/" aria-label="Es ist so schön, ein Mönch zu sein – Liedtext, Analyse und Hintergründe">Es ist so schön, ein Mönch zu sein</a></li>
+            <li><a href="lieder/christendrill/" aria-label="Christendrill – Liedtext, Analyse und Hintergründe">Christendrill</a></li>
+            <li><a href="lieder/das-leben-ist-hart/" aria-label="Das Leben ist hart – Liedtext, Analyse und Hintergründe">Das Leben ist hart</a></li>
+            <li><a href="lieder/himmel-auf-erden/" aria-label="Himmel auf Erden – Liedtext, Analyse und Hintergründe">Himmel auf Erden</a></li>
           </ol>
         </div>
         </section>
@@ -267,7 +277,7 @@
       <div class="wrap listen-grid">
         <div><p class="section-index">Ungeniert online</p><h2 id="stream-title">Bitte <span>nicht</span><br>drücken.</h2><p>Farbenschwarz zum Anhören – das Bundesamt für Gesundheit rät aufgrund unklarer Hinweise der WHO vom Konsum ab.</p></div>
         <div class="links">
-          <a class="platform" href="https://open.spotify.com/search/Farbenschwarz" target="_blank" rel="noopener noreferrer" aria-label="Farbenschwarz auf Spotify suchen"><span class="symbol" aria-hidden="true">♫</span><span><strong>Spotify</strong><small>Jetzt suchen ↗</small></span></a>
+          <a class="platform" href="https://open.spotify.com/intl-de/album/1kYuOJxweepOn4MtpElHUk" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart von Farbenschwarz auf Spotify öffnen"><span class="symbol" aria-hidden="true">♫</span><span><strong>Spotify</strong><small>Aktuelles Album ↗</small></span></a>
           <a class="platform" href="https://www.youtube.com/results?search_query=Farbenschwarz" target="_blank" rel="noopener noreferrer" aria-label="Farbenschwarz auf YouTube suchen"><span class="symbol" aria-hidden="true">▶</span><span><strong>YouTube</strong><small>Jetzt suchen ↗</small></span></a>
           <a class="platform" href="https://music.apple.com/ch/artist/farbenschwarz/6814561334" target="_blank" rel="noopener noreferrer" aria-label="Farbenschwarz-Künstlerprofil auf Apple Music öffnen"><span class="symbol" aria-hidden="true">♪</span><span><strong>Apple Music</strong><small>Künstlerprofil ↗</small></span></a>
         </div>
