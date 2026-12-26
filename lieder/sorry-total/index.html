@@ -5,17 +5,219 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0a0c">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Sorry total von Farbenschwarz: Eigene Liedseite im Farbenschwarz-Archiv. Text und Hintergrundinformationen folgen.">
-<meta name="robots" content="noindex,follow">
+<meta name="description" content="Sorry total von Farbenschwarz: vollständiger Liedtext, satirische Analyse einer scheiternden Läuterung samt Spotify-, YouTube- und Apple-Music-Links.">
+<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://farbenschwarz.ch/lieder/sorry-total/">
-<title>Sorry total | Farbenschwarz</title>
+<meta property="og:type" content="article">
+<meta property="og:title" content="Sorry total – Liedtext, Analyse und Randbemerkungen | Farbenschwarz">
+<meta property="og:description" content="Ein geläuterter Dieb will alles besser machen – und klaut auf dem Weg zur Besserung gleich munter weiter.">
+<meta property="og:image" content="https://farbenschwarz.ch/album-das-leben-ist-hart.webp">
+<title>Sorry total – Liedtext &amp; Analyse | Farbenschwarz</title>
 <link rel="icon" href="../../favicon.png" type="image/png">
 <link rel="stylesheet" href="../archiv.css">
+<style>
+.lyricsbox{margin:37px 0 28px;max-width:850px}
+.lyric-block{margin:0 0 25px;padding:8px 0 20px;border-bottom:1px solid #ffffff18}
+.lyric-block:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.lyric-block .verse{white-space:pre-line;line-height:1.76;margin:0;color:#f5eee7;font-size:16px}
+.lyric-label{display:block;color:var(--cyan);font-size:10px;font-weight:900;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:11px}
+.lyric-block.chorus{padding:18px 20px 16px;border:1px solid #81663a;border-left:4px solid var(--yellow);border-radius:4px;background:linear-gradient(105deg,#4b3a242e,transparent 82%)}
+.lyric-block.chorus .verse{color:#fff2d8}
+.lyric-block.chorus .lyric-label{color:var(--yellow)}
+.lyric-block.bridge{padding:17px 19px;border:1px solid #457c8e;border-left:4px solid var(--cyan);border-radius:4px;background:linear-gradient(105deg,#21bbf911,transparent 82%)}
+.lyric-block.bridge .verse{color:#daefff}
+.lyric-block.bridge .lyric-label{color:var(--cyan)}
+.lyric-block.finale{padding:18px 20px;border:1px solid #aa577b;border-left:4px solid var(--pink);border-radius:4px;background:linear-gradient(105deg,#fa168a1c,transparent 80%)}
+.lyric-block.finale .verse{color:#ffe1ee}
+.lyric-block.finale .lyric-label{color:var(--pink)}
+.storygrid{margin:0 0 67px;grid-template-columns:minmax(0,1.16fr) minmax(0,.84fr);gap:24px}
+.analysis-panel h2{font-size:clamp(28px,3.6vw,38px);line-height:1.16}
+.analysis-panel h3{font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.39;letter-spacing:0;margin:29px 0 11px;color:var(--yellow)}
+.analysis-panel p{line-height:1.85}
+.analysis-lead{font-size:15px!important;color:#f0dedf!important;line-height:1.82!important}
+.glossary-panel h2{font-size:clamp(27px,3.1vw,36px)}
+.glossary-entry{padding:0 0 15px;margin:0 0 17px;border-bottom:1px solid #ffffff1b}
+.glossary-entry:last-of-type{border-bottom:0}
+.glossary-entry h3{font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.4;margin:0 0 4px;color:#fff}
+.glossary-entry p{margin:5px 0 0;font-size:13px}
+.listen-buttons{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 4px}
+.listen-buttons .btn{min-width:150px}
+.btn.apple{color:#ffd8f4;border-color:#8d5a79;background:linear-gradient(180deg,#291823,#20131d)}
+.btn.apple:hover{background:#33202b}
+.audio-note{font-size:12px;color:#b4abad;line-height:1.65;margin:12px 0 0}
+.secret-note{border-top:1px dashed #6a5b65;padding-top:22px;margin-top:24px}
+.secret-note button{background:#271b25;border:1px dashed #aa8d72;border-radius:4px;color:var(--yellow);font:inherit;font-size:12px;font-weight:900;padding:10px 13px;cursor:pointer}
+.secret-note button:hover{background:#36232f}
+.secret-result{display:none;padding:14px 15px;border-left:3px solid var(--pink);background:#2c1a26;border-radius:3px;margin:13px 0 0!important;font-size:12px!important}
+.secret-result.open{display:block}
+@media(max-width:800px){.storygrid{grid-template-columns:1fr;gap:20px}}
+@media(max-width:620px){.listen-buttons{flex-direction:column}.listen-buttons .btn{width:100%}.lyric-block .verse{font-size:15px}.lyric-block.chorus,.lyric-block.bridge,.lyric-block.finale{padding-left:14px;padding-right:14px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicComposition","name":"Sorry total","composer":{"@type":"MusicGroup","name":"Farbenschwarz"},"lyricist":{"@type":"MusicGroup","name":"Farbenschwarz"},"inLanguage":"de-CH","url":"https://farbenschwarz.ch/lieder/sorry-total/"}</script>
 </head>
 <body>
-<header class="sitehead"><div class="wrap headinner"><a class="brand" href="../../" aria-label="Farbenschwarz-Startseite"><span class="pink">F</span><span class="yellow">A</span><span class="cyan">R</span><span class="green">B</span><span class="yellow">EN</span><span class="white">SCHWARZ</span></a><nav class="headlinks" aria-label="Hauptnavigation"><a href="../../">Startseite</a><a href="../../lieder/">Liedarchiv</a></nav></div></header>
-<main><div class="wrap"><nav class="breadcrumbs" aria-label="Brotkrumen"><a href="../../">Startseite</a><span>›</span><a href="../">Liedarchiv</a><span>›</span>Sorry total</nav><section class="song-hero"><div class="song-top"><div class="song-cover"><div class="art-missing" role="img" aria-label="Noch kein Cover hinterlegt"><div class="icon">✳</div><span>Cover wird nachgereicht.<br>Das Beweismittel ist noch unterwegs.</span></div></div><div class="song-heading"><p class="kicker">Akte / Farbenschwarz / Sorry total</p><span class="tag ">Akte in Vorbereitung</span><h1>Sorry total</h1><p class="lead">Diese Akte wurde eröffnet. Das Beweismaterial befindet sich noch in Bearbeitung.</p></div></div></section><div class="storygrid"><section class="panel"><p class="eyebrow">Angebliche Entstehung</p><h2>Wie es dazu kam</h2><p class="placeholder">Hier entstehen Unwahrheiten zum Lied.</p><p>Die Entstehungsgeschichte wird ergänzt, sobald die zuständige Stelle ihre Fantasie ausreichend sortiert hat.</p></section><section class="panel"><p class="eyebrow">Wissenswertes und völlig Unnötiges</p><h2>Randbemerkungen</h2><p>Weitere Hintergründe, amtlich ungeprüfte Anmerkungen und kleine Blödeleien werden hier nachgereicht.</p><p>Bis dahin wird um das übliche Mass an Misstrauen gebeten.</p></section></div><section class="lyricsbox" aria-labelledby="lyrics-title"><p class="eyebrow">Das schriftliche Beweismaterial</p><h2 id="lyrics-title">Der Liedtext</h2><p class="lyricsnote">Noch nicht hinterlegt. Keine Sorge: Es wird nichts unterschlagen, nur aufgeschoben.</p></section></div></main><div class="page-bottom"><div class="wrap"><div class="pager"><a href="../s-heidi/"><small>← Vorheriges Lied</small>S’Heidi</a><a href="../will-mer-schwiizer-sind/"><small>Nächstes Lied →</small>Will mer Schwiizer sind</a></div></div></div>
+<header class="sitehead"><div class="wrap headinner">
+  <a class="brand" href="../../" aria-label="Farbenschwarz – Startseite"><span class="pink">F</span><span class="yellow">A</span><span class="cyan">R</span><span class="green">B</span><span class="yellow">EN</span><span class="white">SCHWARZ</span></a>
+  <nav class="headlinks" aria-label="Hauptnavigation"><a href="../../">Startseite</a><a href="../">Liedarchiv</a></nav>
+</div></header>
+<main><div class="wrap">
+<nav class="breadcrumbs" aria-label="Brotkrumen"><a href="../../">Startseite</a><span>›</span><a href="../">Liedarchiv</a><span>›</span>Sorry total</nav>
+<section class="song-hero" aria-labelledby="song-title"><div class="song-top">
+  <div class="song-cover"><img src="../../album-das-leben-ist-hart.webp" width="1254" height="1254" alt="Albumcover Das Leben ist hart von Farbenschwarz – auch für den Song Sorry total" loading="lazy"></div>
+  <div class="song-heading">
+    <p class="kicker">Akte / Farbenschwarz / Das Leben ist hart · Lied 08</p>
+    <span class="tag ready">Veröffentlicht · 25.12.2026</span>
+    <h1 id="song-title">Sorry <span>total</span></h1>
+    <p class="lead">Nach der Sonntagsmesse will ein reuiger Kleindieb sein Leben bessern. Das Problem: Seine Läuterung scheitert zuverlässig an Espresso, Gipfeli, katholischer Inneneinrichtung und dem alten Reflex, Dinge einfach mitzunehmen.</p>
+    <div class="listen-buttons" aria-label="Sorry total anhören">
+      <a class="btn primary" href="https://open.spotify.com/intl-de/track/6MOreSNWXQ4PwObE5BU6Th" target="_blank" rel="noopener noreferrer" aria-label="Sorry total auf Spotify anhören">♫ Auf Spotify anhören ↗</a>
+      <a class="btn cyan" href="https://www.youtube.com/watch?v=WlS3eBQ0onQ" target="_blank" rel="noopener noreferrer" aria-label="Sorry total auf YouTube anhören">▶ Auf YouTube anhören ↗</a>
+      <a class="btn apple" href="https://music.apple.com/us/song/sorry-total/6845314054" target="_blank" rel="noopener noreferrer" aria-label="Sorry total auf Apple Music anhören"> Auf Apple Music anhören ↗</a>
+    </div>
+    <p class="audio-note">Aus dem Album «Das Leben ist hart» · Track 08 · Laufzeit ca. 3:17 Minuten</p>
+    <div class="song-actions"><a class="btn" href="#lyrics-title">Liedtext lesen ↓</a><a class="btn" href="#analysis-title">Unter der Lupe ↓</a><a class="btn" href="#notes-title">Randbemerkungen ↓</a></div>
+  </div>
+</div></section>
+
+<section class="lyricsbox" aria-labelledby="lyrics-title">
+  <p class="eyebrow">Das schriftliche Beweismaterial</p>
+  <h2 id="lyrics-title">Der vollständige Liedtext</h2>
+  <p class="lyricsnote">Zeichensetzung und Gross-/Kleinschreibung geglättet. Gewollte Umgangssprache, Reime und kleine Verrutschungen bleiben erhalten.</p>
+
+  <div class="lyric-block verse"><span class="lyric-label">Strophe 1</span><p class="verse">Nach der Sonntagsmess
+Ging ich geplagt mit Stress
+Und zittrigen Knien in mein Lieblingscafé.
+Denn diese Predigt
+Hat mich erledigt:
+Beim Diebstahl verärgerst du den Himmels-Portié.
+Weil ich hin und wieder kleptomanisch agier',
+Fürcht' ich um mein Seelenheil, welches dadurch ich traktier'.</p></div>
+
+  <div class="lyric-block chorus"><span class="lyric-label">Refrain 1</span><p class="verse">Es tut mir sorry total,
+dass ich Ihnen was stahl,
+Entschuldigung fürs Dieben.
+Sorry noch mal,
+dass ich Ihnen was stahl,
+ich werd' mich ändern, kein Grund, mich nicht zu lieben.</p></div>
+
+  <div class="lyric-block verse"><span class="lyric-label">Strophe 2</span><p class="verse">Dem Wirt erzählte
+Ich, was mich quälte:
+Ab heut' wird gelebt
+Nach den Geboten, den zehn.
+Lass nichts verschwinden,
+Will nur noch finden.
+Ich spreche Gebete:
+Herrgott, höre mein Flehn.
+Nach Espresso und Gipfel bin ich weg um die Eck',
+doch nicht ohne, dass ich für den Wirt die frohe Botschaft hinterleg'.</p></div>
+
+  <div class="lyric-block chorus"><span class="lyric-label">Refrain 2</span><p class="verse">Es tut mir sorry total,
+dass ich Ihnen was stahl,
+Entschuldigung fürs Dieben.
+Sorry noch mal,
+dass ich Ihnen was stahl,
+ich werd' mich ändern, kein Grund, mich nicht zu lieben.</p></div>
+
+  <div class="lyric-block bridge"><span class="lyric-label">Strophe 3 · Beichte</span><p class="verse">Auf der Stelle,
+schnell zur Kapelle,
+sofort Busse zu tun,
+war meines Herzens Begehr.
+Zum Priester sprach ich:
+Gebote brach ich.
+Vergeben Sie mir,
+die Sünde drückt mich zu schwer.
+Der Geistliche sprach, ich verstand nicht ein Wort,
+so ging ich von dannen, und ein goldnes Kruzifix kam fort.</p></div>
+
+  <div class="lyric-block finale"><span class="lyric-label">Schlussrefrain</span><p class="verse">Es tut mir sorry total,
+dass ich Ihnen was stahl,
+Entschuldigung – fürs Dieben.
+Sorry noch mal,
+dass ich Ihnen was stahl,
+ich werd' mich ändern, kein Grund, mich nicht zu lieben.
+
+Sorry noch mal,
+dass ich Ihnen was stahl,
+entschuldigt fürs Stibitzen.
+Sorry total,
+dass ich Ihnen was stahl,
+der Richter sagt, ich müsse länger sitzen.
+
+Sorry total,
+dass ich Ihnen was stahl,
+Entschuldigung fürs Klauen.
+Sorry noch mal,
+dass ich Ihnen was stahl,
+ich werd' mich ändern, kein Grund, mich zu verhauen.</p></div>
+</section>
+
+<div class="storygrid">
+<section class="panel analysis-panel" aria-labelledby="analysis-title">
+  <p class="eyebrow">Unter der Lupe</p>
+  <h2 id="analysis-title">Beichte, Besserung und fortgesetzte Langfingertechnik</h2>
+  <p class="analysis-lead">«Sorry total» ist ein wunderbar unzuverlässiges Läuterungslied. Der Erzähler erkennt sein moralisches Problem, spricht es offen aus, sucht Trost im Glauben – und setzt seine Diebstähle beinahe nahtlos fort. Gerade aus dieser Diskrepanz bezieht der Song seinen Witz: Nicht die Einsicht fehlt, sondern jede praktische Konsequenz.</p>
+
+  <h3>1. Ein Sünder mit schlechtem Gewissen – aber ohne Bremse</h3>
+  <p>Schon die ersten Zeilen setzen die Figur klar: Nach der Sonntagsmesse ist der Erzähler nicht etwa fromm gestärkt, sondern «geplagt mit Stress» und auf «zittrigen Knien» unterwegs. Das religiöse Pflichtprogramm hat ihn nicht beruhigt, sondern verunsichert. Der Predigtinhalt ist simpel genug: Wer stiehlt, gefährdet sein Seelenheil. Für jemanden, der «hin und wieder kleptomanisch agier'», ist das naturgemäss schlechte Nachricht.</p>
+  <p>Der Clou liegt aber darin, dass der Mann seine Lage erstaunlich klar benennt. Er weiss, was er tut. Er weiss sogar, dass es theologisch ungünstig ist. Doch Erkenntnis und Verhalten laufen in diesem Lied strikt getrennt voneinander. Das ist die Grundmechanik des ganzen Stücks.</p>
+
+  <h3>2. «Sorry total» – eine Entschuldigung als Schlagerfloskel</h3>
+  <p>Der Titel ist bereits die Pointe in Kurzform. «Sorry total» klingt übertrieben, modern, leicht infantil und ein wenig nach halbherziger Schadensbegrenzung. Es ist gerade kein würdevoller Ausdruck von Reue, sondern eine grob zusammengezimmerte Sofortentschuldigung. Die Höflichkeit wirkt formelhaft, während das Delikt erstaunlich unpräzise bleibt: «dass ich Ihnen was stahl».</p>
+  <p>Der Refrain ist darum weniger Reuegesang als Selbstberuhigung. Besonders stark ist die Zeile «kein Grund, mich nicht zu lieben». Hier verrutscht das moralische Zentrum komplett. Nicht das Opfer steht im Vordergrund, nicht der verursachte Schaden, sondern die eigene Liebenswürdigkeit des Täters. Der Erzähler entschuldigt sich, um weiterhin sympathisch erscheinen zu dürfen.</p>
+
+  <h3>3. Das Café als erste Bewährungsprobe – und erster Totalschaden</h3>
+  <p>In der zweiten Strophe erklärt der Protagonist feierlich seine Bekehrung: «Ab heut' wird gelebt / nach den Geboten, den zehn.» Er sagt es sogar dem Wirt und fasst zusammen, was ab jetzt gelten soll: nichts verschwinden lassen, nur noch finden. Sprachlich ist das schon herrlich verdächtig. Wer so stark betonen muss, dass er künftig nichts mitnimmt, kündigt seine nächste Tat praktisch bereits an.</p>
+  <p>Genau so kommt es. Nach Espresso und Gipfel verschwindet der Erzähler «weg um die Eck'» – nicht ohne eine «frohe Botschaft» für den Wirt zu hinterlassen. Diese «frohe Botschaft» besteht offenkundig nicht nur aus Worten. Die Formulierung ist euphemistisch und biblisch aufgeladen zugleich: Der Diebstahl tarnt sich als gute Nachricht.</p>
+
+  <h3>4. Religiöse Sprache als Tarnmaterial</h3>
+  <p>Das Lied arbeitet gezielt mit religiösem Wortschatz: Sonntagsmesse, Gebote, Herrgott, Busse, Kapelle, Priester, Vergebung, Kruzifix. All diese Wörter erzeugen einen Klangraum von Moral, Ernst und Gewissen. Gerade deshalb knallt die Komik so gut, wenn der Erzähler diese Sprache für seine persönliche Schadensverwaltung benutzt.</p>
+  <p>Er hat keine gottlose Haltung. Im Gegenteil: Er nimmt das religiöse Koordinatensystem ernst genug, um Angst vor Konsequenzen zu haben. Aber er benutzt es nicht zur Umkehr, sondern zur kosmetischen Aufbereitung seiner Vergehen. Der Glaube liefert ihm nicht die Bremse, sondern das Vokabular fürs nachträgliche Rechtfertigen.</p>
+
+  <h3>5. Die Kapelle als zweite Bewährungsprobe – mit vergoldetem Ausgang</h3>
+  <p>Nach dem misslungenen Café-Neuanfang folgt sofort der nächste Versuch: «Sofort Busse zu tun / war meines Herzens Begehr.» Das ist fast schon hektische Frömmigkeit. Er will jetzt wirklich alles richtig machen, spricht mit dem Priester und bekennt seine Schuld. Formal tut er also genau das, was man von einem aufrichtigen Sünder erwarten könnte.</p>
+  <p>Und wieder kippt das Ganze im letzten Moment. «Der Geistliche sprach, ich verstand nicht ein Wort, / so ging ich von dannen, und ein goldnes Kruzifix kam fort.» Diese Schlusspointe ist herrlich unerquicklich: Selbst die Beichte endet in Beschaffungskriminalität. Dass es ausgerechnet ein <em>goldnes</em> Kruzifix ist, macht die Sache noch schöner. Das Symbol der Erlösung wird zum transportablen Wertgegenstand.</p>
+
+  <h3>6. Schuldgefühl ja, Lernkurve nein</h3>
+  <p>Das Lied zeichnet keine kalte Gaunerfigur, sondern jemanden, der tatsächlich unter seinem Tun leidet. Genau deshalb bleibt er komisch statt bedrohlich. Er ist nicht stolz auf seine Taten, aber auch nicht fähig, sie zu unterlassen. Immer wenn Gewissensarbeit einsetzt, ist die nächste Gelegenheit zum Mitnehmen schon da.</p>
+  <p>Der finale Refrain steigert diese Spirale. Aus «Dieben» wird «Stibitzen», aus moralischer Sorge wird richterliche Realität: «Der Richter sagt, ich müsse länger sitzen.» Nun ist die gesellschaftliche Konsequenz eingetreten. Trotzdem endet das Stück nicht mit Einsicht, sondern mit einer weiteren Entschuldigung und dem Wunsch, bitte trotzdem nicht verprügelt zu werden. Das Ich bleibt vollständig bei sich selbst.</p>
+
+  <h3>7. Warum das Lied auf dem Album genau hier sitzt</h3>
+  <p>Auf dem Album <em>Das Leben ist hart</em> steht «Sorry total» an achter Stelle – also genau an der Schwelle zur zweiten Hälfte. Nach den vergleichsweise kürzeren oder leichter wirkenden Stücken davor markiert der Song einen Übergang: Der Witz bleibt zugänglich, aber die Selbsttäuschung der Figuren tritt stärker hervor. Danach folgen mit «Colorado River», «Des Bänkelsängers Moritat», «Christendrill» und dem Titelsong zunehmend düsterere oder bösere Stoffe.</p>
+  <p>«Sorry total» ist damit kein harmloser Zwischenlacher, sondern ein Kipppunkt. Das Lied zeigt bereits sehr deutlich, wie freundlich klingende Formen – Refrain, Entschuldigung, religiöse Sprache – mit unerquicklich menschlichem Verhalten kollidieren. Es lacht nicht bloss über Diebstahl, sondern über den alten Wunsch, man möge einen trotz allem bitte weiterhin mögen.</p>
+
+  <h3>8. Die eigentliche Satire: Reue als Imagepflege</h3>
+  <p>Am Ende bleibt die zentrale Beobachtung: Der Erzähler entschuldigt sich nicht, um den Schaden wiedergutzumachen, sondern um seine soziale und moralische Selbstdarstellung zu retten. «Kein Grund, mich nicht zu lieben» ist dafür der perfekte Schlüssel. Es geht um Zuneigung, Nachsicht und um das Bedürfnis, trotz offenkundiger Wiederholungstäterschaft als netter Mensch durchzugehen.</p>
+  <p><strong>Gerade darin liegt die Stärke des Liedes:</strong> Es karikiert nicht nur den Langfinger, sondern auch die allzu menschliche Technik, eigene Fehler sofort in sympathische Schwäche umzudeuten. Der Mann sagt dauernd «sorry» – und klaut weiter. Viel präziser kann man den Unterschied zwischen Schuldbewusstsein und Veränderung kaum in knapp über drei Minuten verpacken.</p>
+</section>
+
+<section class="panel glossary-panel" aria-labelledby="notes-title">
+  <p class="eyebrow">Wissenswertes und bedingt Notwendiges</p>
+  <h2 id="notes-title">Randbemerkungen</h2>
+  <p class="fictitious">Diese Liedakte behandelt eine satirische Figur. Hinweise auf Gewissensbisse, Diebstahl oder «kleptomanisches» Verhalten sind hier Teil der Erzählung – keine Diagnose und kein moraltheologisches Gutachten.</p>
+
+  <div class="glossary-entry"><h3>Sonntagsmess</h3><p>Umgangssprachlich verkürzte Form von «Sonntagsmesse». Gleich in der ersten Zeile trifft kirchlicher Ernst auf den nervösen Zustand des Erzählers.</p></div>
+  <div class="glossary-entry"><h3>Himmels-Portié</h3><p>Eine absichtlich komische Veredelung von «Portier». Der Himmel erscheint wie ein Hotel mit Türsteher; das Jenseits bekommt Verwaltungscharakter.</p></div>
+  <div class="glossary-entry"><h3>«Kleptomanisch agier'»</h3><p>Im Lied ist das eine selbstbeschreibende Formel des Erzählers. Sie wirkt gelehrt, entschuldigend und verdächtig bequem zugleich.</p></div>
+  <div class="glossary-entry"><h3>Espresso und Gipfel</h3><p>Der «Gipfel» ist in der Schweiz die verbreitete Bezeichnung für ein Croissant. Dass ausgerechnet ein harmloser Cafébesuch in den nächsten Diebstahl mündet, macht die Szene besonders unerquicklich.</p></div>
+  <div class="glossary-entry"><h3>«Weg um die Eck'»</h3><p>Typische verkürzte Umgangsform. Sie verleiht dem Lied erzählerische Beweglichkeit und ein leicht mundartnahes Kolorit, ohne ganz in Dialekt überzugehen.</p></div>
+  <div class="glossary-entry"><h3>Die «frohe Botschaft»</h3><p>Im christlichen Sprachgebrauch ist das Evangelium gemeint. Im Lied kippt der Ausdruck in Ironie: Die Botschaft für den Wirt dürfte eher unerquicklich als froh ausgefallen sein.</p></div>
+  <div class="glossary-entry"><h3>Busse tun</h3><p>Eine religiöse Formel für Reue, Umkehr und das Eingestehen von Schuld. Der Erzähler meint es vielleicht kurzfristig ernst – hält aber erwartbar nicht lange durch.</p></div>
+  <div class="glossary-entry"><h3>Kruzifix</h3><p>Ein Kreuz mit der Darstellung des gekreuzigten Christus. Dass ausgerechnet dieses Objekt als Trophäe verschwindet, ist die wichtigste Pointe der Beichtszene.</p></div>
+  <div class="glossary-entry"><h3>«Länger sitzen»</h3><p>Der Richter bringt die juristische Ebene ins Spiel. «Sitzen» meint hier nicht Bequemlichkeit, sondern Haft.</p></div>
+  <div class="glossary-entry"><h3>Die Anrede «Ihnen»</h3><p>Der Refrain entschuldigt sich höflich und unpersönlich. Das Opfer bleibt austauschbar, fast bürokratisch. Auch darin steckt der Witz.</p></div>
+  <div class="glossary-entry"><h3>Warum «sorry»?</h3><p>Das englische Lehnwort klingt flapsiger und zeitgenössischer als ein feierliches «Es tut mir leid». Genau diese Halbherzigkeit ist für den Song zentral.</p></div>
+  <div class="secret-note">
+    <button type="button" id="beute-button" aria-controls="beute-protokoll" aria-expanded="false">Beschlagnahmtes Fundgut öffnen ✦</button>
+    <p id="beute-protokoll" class="secret-result" role="status"><strong>Amt für reuige Wiederholungstäter · Vorläufiges Sicherstellungsprotokoll:</strong> 1 moralische Läuterung, 1 unklare Café-Entwendung, 1 goldnes Kruzifix, mehrere Entschuldigungen, null nachhaltige Verhaltensänderungen. Der Beschuldigte bittet um Milde und um fortgesetzte Liebenswürdigkeit im sozialen Umgang.</p>
+  </div>
+</section>
+</div>
+</div></main>
+<div class="page-bottom"><div class="wrap"><div class="pager"><a href="../es-ist-so-schoen-ein-moench-zu-sein/"><small>← Vorheriger Albumsong</small>Es ist so schön, ein Mönch zu sein</a><a href="../colorado-river/"><small>Nächster Albumsong →</small>Colorado River</a></div></div></div>
 <footer class="foot"><div class="wrap">© <span id="year">2026</span> Farbenschwarz · Sämtliche Rechte vorbehalten. Sämtliche Pflichten höflich abgelehnt. <a href="../../">Zur Startseite ↑</a></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+(()=>{const b=document.getElementById('beute-button');const p=document.getElementById('beute-protokoll');b.addEventListener('click',()=>{const expanded=p.classList.toggle('open');b.setAttribute('aria-expanded',String(expanded));});})();
+</script>
 </body>
 </html>
