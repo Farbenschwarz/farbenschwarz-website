@@ -164,6 +164,40 @@
     .news-next h2 span{color:var(--yellow)}
     @media(max-width:760px){.news-next{display:block;padding-top:38px}.news-next .section-note{margin-top:12px;max-width:500px}}
     @media(max-width:420px){.album-in-news .album-stamp{left:-3px;font-size:10px}}
+
+    /* Acht Beweisstücke und Plattformfarben (Spotify grün, YouTube rot, Apple Music pink). */
+    :root{--spotify:#1ed760;--youtube:#ff5757;--apple:#ff74bc}
+    .song{display:flex;flex-direction:column}
+    .song-coverlink{display:block;overflow:hidden}
+    .song-coverlink img{transition:transform .25s ease}
+    .song-coverlink:hover img{transform:scale(1.035)}
+    .song-copy{display:flex;flex-direction:column;flex:1}
+    .song-title a:hover,.song-title a:focus-visible{color:var(--yellow)}
+    .song-links{flex-direction:row;flex-wrap:wrap;gap:7px;align-items:flex-start;justify-content:flex-start;margin-top:auto;padding-top:18px}
+    .song-link{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;border:1px solid currentColor;border-radius:4px;padding:6px 8px;line-height:1.2;letter-spacing:.12px;font-size:10px;background:transparent;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+    .song-link.service-spotify{color:var(--spotify);border-color:#1ed76073;background:#1ed7600e}
+    .song-link.service-youtube{color:var(--youtube);border-color:#ff57577a;background:#ff57570d}
+    .song-link.service-apple{color:var(--apple);border-color:#ff74bc7a;background:#ff74bc0d}
+    .song-link.service-spotify:hover{background:var(--spotify);color:#111;border-color:var(--spotify)}
+    .song-link.service-youtube:hover{background:var(--youtube);color:#111;border-color:var(--youtube)}
+    .song-link.service-apple:hover{background:var(--apple);color:#111;border-color:var(--apple)}
+    .btn.service-spotify{background:var(--spotify);border-color:var(--spotify);color:#0c1b12}
+    .btn.service-youtube{background:var(--youtube);border-color:var(--youtube);color:#221011}
+    .btn.service-apple{background:var(--apple);border-color:var(--apple);color:#25101d}
+    .btn.service-spotify:hover{background:#64e890}
+    .btn.service-youtube:hover{background:#ff8585}
+    .btn.service-apple:hover{background:#ff9bce}
+    .platform.service-spotify{border-color:#1ed7608e;background:#1ed7600b}
+    .platform.service-youtube{border-color:#ff57578e;background:#ff57570b}
+    .platform.service-apple{border-color:#ff74bc8e;background:#ff74bc0b}
+    .platform.service-spotify .symbol{color:var(--spotify)}
+    .platform.service-youtube .symbol{color:var(--youtube)}
+    .platform.service-apple .symbol{color:var(--apple)}
+    .platform.service-spotify:hover{background:#1ed76023}
+    .platform.service-youtube:hover{background:#ff575723}
+    .platform.service-apple:hover{background:#ff74bc23}
+    @media(max-width:600px){.song-links{gap:6px;padding-top:14px}.song-link{font-size:9px;padding:5px 7px}}
+    @media(prefers-reduced-motion:reduce){.song-coverlink img{transition:none}}
   </style>
 </head>
 <body>
@@ -206,9 +240,9 @@
             <p>Farbenschwarz nimmt Sie/dich/Pudel mit auf eine musikalische Achterbahnfahrt ohne Sicherheitsbügel. Zunächst scheint die Welt noch in Ordnung – und zwar 13 Sekunden lang. Dann wird gepredigt, gehuldigt, geliebt, gestorben, gelitten, getrunken ...</p>
             <p>Sicher ist nur: <strong>Hören vergeudet Lebenszeit.</strong></p>
             <div class="actions album-actions">
-              <a class="btn primary" href="https://open.spotify.com/intl-de/album/1kYuOJxweepOn4MtpElHUk" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart direkt auf Spotify anhören">Spotify ↗</a>
-              <a class="btn" href="https://www.youtube.com/playlist?list=OLAK5uy_lTOGLfwJxk0ReVRA35bdravcd4qFv8yV0" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart auf YouTube als Playlist anhören">YouTube ↗</a>
-              <a class="btn" href="https://music.apple.com/us/album/das-leben-ist-hart/6845314045" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart bei Apple Music anhören">Apple Music ↗</a>
+              <a class="btn service-spotify" href="https://open.spotify.com/intl-de/album/1kYuOJxweepOn4MtpElHUk" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart direkt auf Spotify anhören">Spotify ↗</a>
+              <a class="btn service-youtube" href="https://www.youtube.com/playlist?list=OLAK5uy_lTOGLfwJxk0ReVRA35bdravcd4qFv8yV0" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart auf YouTube als Playlist anhören">YouTube ↗</a>
+              <a class="btn service-apple" href="https://music.apple.com/us/album/das-leben-ist-hart/6845314045" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart bei Apple Music anhören">Apple Music ↗</a>
               <a class="btn" href="#album-tracklist">Zu den 13 Liedakten ↓</a>
             </div>
             <p class="album-small">Seit 25.12.2026 auf den Streamingdiensten. Physisch nicht zu kaufen – immerhin! <button class="paw paw-next" type="button" data-easter="album" aria-label="Kleines Geheimnis beim Album entdecken" title="Das sieht verdächtig aus">✣</button></p>
@@ -250,8 +284,8 @@
         <p>Johanna Spyri erzählte bereits 1880 von Heidi und dem Leben in den Alpen. Leider konnte sie damals nicht sämtliche historisch höchst fragwürdigen Ereignisse rund um den Alpöhi, die Geissen und den Geissenpeter berücksichtigen. Farbenschwarz holt diese Versäumnisse nun mit der gebotenen pädagogischen Verantwortung nach.</p>
         <p>Liebevoll vertont, kindergartengerecht aufbereitet und selbstverständlich auch für die Oberstufe geeignet. Lehrpersonen wird empfohlen, vor dem gemeinsamen Singen die Zustimmung der Eltern und gegebenenfalls der Schulleitung einzuholen.</p>
         <div class="release-actions">
-          <a class="btn primary" href="https://open.spotify.com/track/06JXhTtUMal8SQNNbNj8HM" target="_blank" rel="noopener noreferrer" aria-label="S’Heidi direkt auf Spotify anhören">Auf Spotify anhören ↗</a>
-          <a class="btn" href="https://www.youtube.com/watch?v=J8dfGGXdpIQ" target="_blank" rel="noopener noreferrer" aria-label="S’Heidi direkt auf YouTube anschauen">Auf YouTube ansehen ↗</a>
+          <a class="btn service-spotify" href="https://open.spotify.com/track/06JXhTtUMal8SQNNbNj8HM" target="_blank" rel="noopener noreferrer" aria-label="S’Heidi direkt auf Spotify anhören">Auf Spotify anhören ↗</a>
+          <a class="btn service-youtube" href="https://www.youtube.com/watch?v=J8dfGGXdpIQ" target="_blank" rel="noopener noreferrer" aria-label="S’Heidi direkt auf YouTube anschauen">Auf YouTube ansehen ↗</a>
         </div>
         <div class="video-wrap">
           <iframe src="https://www.youtube-nocookie.com/embed/J8dfGGXdpIQ" title="S’Heidi – Farbenschwarz auf YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
@@ -262,12 +296,72 @@
     </section>
     <section class="section" id="musik" aria-labelledby="music-heading">
       <div class="wrap">
-        <div class="section-head"><div><p class="section-index">Musikalische Vergehen</p><h2 id="music-heading">Die <span>Beweisstücke</span></h2></div><p class="section-note">Vier Kostproben aus dem Farbenschwarz-Universum mit Verdacht auf Moralzerlegung.</p></div>
+        <div class="section-head"><div><p class="section-index">Musikalische Vergehen</p><h2 id="music-heading">Die <span>Beweisstücke</span></h2></div><p class="section-note">Acht Fälle aus dem Farbenschwarz-Universum. Keine Entlastungszeugen.</p></div>
         <div class="covers">
-          <article class="song"><img src="cover-will-mer-schwiizer-sind.webp" width="820" height="820" loading="lazy" alt="Originalcover Will mir Schwiizer sind – ein weisshaariger Schweizer mit Akkordeon vor Alpen und Schweizerfahne"><div class="song-copy"><h3 class="song-title">Will mer Schwiizer sind</h3><p class="song-note">Eine heimatverbundene musikalische Selbstanzeige.</p><div class="song-links"><a class="song-link" href="https://open.spotify.com/intl-de/track/5tKSxnLQIwmU5NAnxkdQp8?si=ecd0fa284bcb4533" target="_blank" rel="noopener noreferrer" aria-label="Will mer Schwiizer sind auf Spotify öffnen">Spotify ↗</a><a class="song-link youtube" href="https://www.youtube.com/watch?v=QmD90kzmcQE" target="_blank" rel="noopener noreferrer" aria-label="Will mer Schwiizer sind auf YouTube ansehen">YouTube ↗</a></div></div></article>
-          <article class="song"><img src="cover-moench.webp" width="820" height="820" loading="lazy" alt="Originalcover Es ist so schön, ein Mönch zu sein – ausgelassen feiernde Mönche mit Bierkrug an einer reich gedeckten Tafel"><div class="song-copy"><h3 class="song-title">Es ist so schön, ein Mönch zu sein</h3><p class="song-note">Andacht mit ungewissem Ausgang.</p><div class="song-links"><a class="song-link" href="https://open.spotify.com/intl-de/album/46F3h3GAnami5XSrL98Zpv?si=ld3MF8DyTJqYko-IKnqrvg" target="_blank" rel="noopener noreferrer" aria-label="Es ist so schön, ein Mönch zu sein auf Spotify öffnen">Spotify ↗</a><a class="song-link youtube" href="https://www.youtube.com/watch?v=MA7KA08mIXs" target="_blank" rel="noopener noreferrer" aria-label="Es ist so schön, ein Mönch zu sein auf YouTube ansehen">YouTube ↗</a></div></div></article>
-          <article class="song"><img src="cover-briefmarkensammlung.webp" width="820" height="820" loading="lazy" alt="Originalcover Briefmarkensammlung – ein Sammler mit Lupe und zahlreichen Briefmarken"><div class="song-copy"><h3 class="song-title">Briefmarken&shy;sammlung</h3><p class="song-note">Ein Hobby voller Leidenschaft. Und erstaunlich vieler Briefmarken.</p><div class="song-links"><a class="song-link" href="https://open.spotify.com/intl-de/album/5BTJnsGX3RFM2MF7LSSiPp?si=_w06668cRkyqo3kDLqH-Pw" target="_blank" rel="noopener noreferrer" aria-label="Briefmarkensammlung auf Spotify öffnen">Spotify ↗</a><a class="song-link youtube" href="https://www.youtube.com/watch?v=VwLo2f1eHwU" target="_blank" rel="noopener noreferrer" aria-label="Briefmarkensammlung auf YouTube ansehen">YouTube ↗</a></div></div></article>
-          <article class="song"><img src="cover-oh-gabi.webp" width="820" height="820" loading="lazy" alt="Originalcover Oh Gabi! – bunte Blumen und farbige Schrift"><div class="song-copy"><h3 class="song-title">Oh Gabi!</h3><p class="song-note">Grosse Gefühle am Blumenstand. Gewisse Risiken inbegriffen.</p><div class="song-links"><a class="song-link" href="https://open.spotify.com/intl-de/album/4ZVeCDI8CtLNPQPPoAUUgT?si=F2Dslap-RWGv4M-gcyQbhw" target="_blank" rel="noopener noreferrer" aria-label="Oh Gabi! auf Spotify öffnen">Spotify ↗</a><a class="song-link youtube" href="https://www.youtube.com/watch?v=Btig3VsmPtE" target="_blank" rel="noopener noreferrer" aria-label="Oh Gabi! auf YouTube ansehen">YouTube ↗</a></div></div></article>
+          <article class="song">
+            <a class="song-coverlink" href="lieder/will-mer-schwiizer-sind/" aria-label="Liedakte zu Will mer Schwiizer sind öffnen"><img src="cover-will-mer-schwiizer-sind.webp" width="820" height="820" loading="lazy" alt="Cover von Will mer Schwiizer sind – Farbenschwarz"></a>
+            <div class="song-copy">
+              <h3 class="song-title"><a href="lieder/will-mer-schwiizer-sind/" aria-label="Liedakte zu Will mer Schwiizer sind öffnen">Will mer Schwiizer sind</a></h3>
+              <p class="song-note">Eine heimatverbundene musikalische Selbstanzeige.</p>
+              <div class="song-links"><a class="song-link service-spotify" href="https://open.spotify.com/intl-de/track/5tKSxnLQIwmU5NAnxkdQp8?si=ecd0fa284bcb4533" target="_blank" rel="noopener noreferrer" aria-label="Will mer Schwiizer sind auf Spotify anhören">Spotify ↗</a><a class="song-link service-youtube" href="https://www.youtube.com/watch?v=QmD90kzmcQE" target="_blank" rel="noopener noreferrer" aria-label="Will mer Schwiizer sind auf YouTube anhören">YouTube ↗</a><a class="song-link service-apple" href="https://music.apple.com/us/album/will-mir-schwiizer-sind-single/6814920644" target="_blank" rel="noopener noreferrer" aria-label="Will mer Schwiizer sind auf Apple Music anhören">Apple Music ↗</a></div>
+            </div>
+          </article>
+          <article class="song">
+            <a class="song-coverlink" href="lieder/es-ist-so-schoen-ein-moench-zu-sein/" aria-label="Liedakte zu Es ist so schön, ein Mönch zu sein öffnen"><img src="cover-moench.webp" width="820" height="820" loading="lazy" alt="Cover von Es ist so schön, ein Mönch zu sein – Farbenschwarz"></a>
+            <div class="song-copy">
+              <h3 class="song-title"><a href="lieder/es-ist-so-schoen-ein-moench-zu-sein/" aria-label="Liedakte zu Es ist so schön, ein Mönch zu sein öffnen">Es ist so schön, ein Mönch zu sein</a></h3>
+              <p class="song-note">Andacht mit ungewissem Ausgang.</p>
+              <div class="song-links"><a class="song-link service-spotify" href="https://open.spotify.com/intl-de/album/46F3h3GAnami5XSrL98Zpv?si=ld3MF8DyTJqYko-IKnqrvg" target="_blank" rel="noopener noreferrer" aria-label="Es ist so schön, ein Mönch zu sein auf Spotify anhören">Spotify ↗</a><a class="song-link service-youtube" href="https://www.youtube.com/watch?v=MA7KA08mIXs" target="_blank" rel="noopener noreferrer" aria-label="Es ist so schön, ein Mönch zu sein auf YouTube anhören">YouTube ↗</a><a class="song-link service-apple" href="https://music.apple.com/us/album/es-ist-so-sch%C3%B6n-ein-m%C3%B6nch-zu-sein-single/6816621613" target="_blank" rel="noopener noreferrer" aria-label="Es ist so schön, ein Mönch zu sein auf Apple Music anhören">Apple Music ↗</a></div>
+            </div>
+          </article>
+          <article class="song">
+            <a class="song-coverlink" href="lieder/briefmarkensammlung/" aria-label="Liedakte zu Briefmarkensammlung öffnen"><img src="cover-briefmarkensammlung.webp" width="820" height="820" loading="lazy" alt="Cover von Briefmarkensammlung – Farbenschwarz"></a>
+            <div class="song-copy">
+              <h3 class="song-title"><a href="lieder/briefmarkensammlung/" aria-label="Liedakte zu Briefmarkensammlung öffnen">Briefmarkensammlung</a></h3>
+              <p class="song-note">Ein Hobby voller Leidenschaft. Und erstaunlich vieler Briefmarken.</p>
+              <div class="song-links"><a class="song-link service-spotify" href="https://open.spotify.com/intl-de/album/5BTJnsGX3RFM2MF7LSSiPp?si=_w06668cRkyqo3kDLqH-Pw" target="_blank" rel="noopener noreferrer" aria-label="Briefmarkensammlung auf Spotify anhören">Spotify ↗</a><a class="song-link service-youtube" href="https://www.youtube.com/watch?v=VwLo2f1eHwU" target="_blank" rel="noopener noreferrer" aria-label="Briefmarkensammlung auf YouTube anhören">YouTube ↗</a><a class="song-link service-apple" href="https://music.apple.com/us/album/briefmarkensammlung-single/6817942701" target="_blank" rel="noopener noreferrer" aria-label="Briefmarkensammlung auf Apple Music anhören">Apple Music ↗</a></div>
+            </div>
+          </article>
+          <article class="song">
+            <a class="song-coverlink" href="lieder/oh-gabi/" aria-label="Liedakte zu Oh Gabi! öffnen"><img src="cover-oh-gabi.webp" width="820" height="820" loading="lazy" alt="Cover von Oh Gabi! – Farbenschwarz"></a>
+            <div class="song-copy">
+              <h3 class="song-title"><a href="lieder/oh-gabi/" aria-label="Liedakte zu Oh Gabi! öffnen">Oh Gabi!</a></h3>
+              <p class="song-note">Grosse Gefühle am Blumenstand. Gewisse Risiken inbegriffen.</p>
+              <div class="song-links"><a class="song-link service-spotify" href="https://open.spotify.com/intl-de/album/4ZVeCDI8CtLNPQPPoAUUgT?si=F2Dslap-RWGv4M-gcyQbhw" target="_blank" rel="noopener noreferrer" aria-label="Oh Gabi! auf Spotify anhören">Spotify ↗</a><a class="song-link service-youtube" href="https://www.youtube.com/watch?v=Btig3VsmPtE" target="_blank" rel="noopener noreferrer" aria-label="Oh Gabi! auf YouTube anhören">YouTube ↗</a><a class="song-link service-apple" href="https://music.apple.com/us/album/oh-gabi-single/6823716617" target="_blank" rel="noopener noreferrer" aria-label="Oh Gabi! auf Apple Music anhören">Apple Music ↗</a></div>
+            </div>
+          </article>
+          <article class="song">
+            <a class="song-coverlink" href="lieder/colorado-river/" aria-label="Liedakte zu Colorado River öffnen"><img src="cover-colorado-river.webp" width="820" height="820" loading="lazy" alt="Cover von Colorado River – Farbenschwarz"></a>
+            <div class="song-copy">
+              <h3 class="song-title"><a href="lieder/colorado-river/" aria-label="Liedakte zu Colorado River öffnen">Colorado River</a></h3>
+              <p class="song-note">Ein Mord, ein Justizirrtum und eine unbeschwerte Bootsfahrt.</p>
+              <div class="song-links"><a class="song-link service-spotify" href="https://open.spotify.com/intl-de/track/4QukNPpTrdXXQuKuhkBMxk?autoplay_ok=1" target="_blank" rel="noopener noreferrer" aria-label="Colorado River auf Spotify anhören">Spotify ↗</a><a class="song-link service-youtube" href="https://www.youtube.com/watch?v=s2DcUlAVTuM" target="_blank" rel="noopener noreferrer" aria-label="Colorado River auf YouTube anhören">YouTube ↗</a><a class="song-link service-apple" href="https://music.apple.com/us/song/colorado-river/6845314052" target="_blank" rel="noopener noreferrer" aria-label="Colorado River auf Apple Music anhören">Apple Music ↗</a></div>
+            </div>
+          </article>
+          <article class="song">
+            <a class="song-coverlink" href="lieder/das-leben-ist-hart/" aria-label="Liedakte zu Das Leben ist hart öffnen"><img src="album-das-leben-ist-hart.webp" width="820" height="820" loading="lazy" alt="Cover von Das Leben ist hart – Farbenschwarz"></a>
+            <div class="song-copy">
+              <h3 class="song-title"><a href="lieder/das-leben-ist-hart/" aria-label="Liedakte zu Das Leben ist hart öffnen">Das Leben ist hart</a></h3>
+              <p class="song-note">Ein schwarzer Walzer durch die Abgründe der Menschheit.</p>
+              <div class="song-links"><a class="song-link service-spotify" href="https://open.spotify.com/intl-de/track/59UmKl97CGqz6p0uWizYeo" target="_blank" rel="noopener noreferrer" aria-label="Das Leben ist hart auf Spotify anhören">Spotify ↗</a><a class="song-link service-youtube" href="https://www.youtube.com/watch?v=WDKOobiIUk8&amp;list=OLAK5uy_lTOGLfwJxk0ReVRA35bdravcd4qFv8yV0&amp;index=12" target="_blank" rel="noopener noreferrer" aria-label="Das Leben ist hart auf YouTube anhören">YouTube ↗</a><a class="song-link service-apple" href="https://music.apple.com/us/song/das-leben-ist-hart/6845314057" target="_blank" rel="noopener noreferrer" aria-label="Das Leben ist hart auf Apple Music anhören">Apple Music ↗</a></div>
+            </div>
+          </article>
+          <article class="song">
+            <a class="song-coverlink" href="lieder/himmel-auf-erden/" aria-label="Liedakte zu Himmel auf Erden öffnen"><img src="cover-himmel-auf-erden.webp" width="820" height="820" loading="lazy" alt="Cover von Himmel auf Erden – Farbenschwarz"></a>
+            <div class="song-copy">
+              <h3 class="song-title"><a href="lieder/himmel-auf-erden/" aria-label="Liedakte zu Himmel auf Erden öffnen">Himmel auf Erden</a></h3>
+              <p class="song-note">Die Sehnsucht nach Glück. Die Welt hat andere Pläne.</p>
+              <div class="song-links"><a class="song-link service-spotify" href="https://open.spotify.com/intl-de/track/3wBdOXsvW2vyHxR3FVShRr" target="_blank" rel="noopener noreferrer" aria-label="Himmel auf Erden auf Spotify anhören">Spotify ↗</a><a class="song-link service-youtube" href="https://www.youtube.com/watch?v=tjcgie7vU80&amp;list=OLAK5uy_lTOGLfwJxk0ReVRA35bdravcd4qFv8yV0&amp;index=13" target="_blank" rel="noopener noreferrer" aria-label="Himmel auf Erden auf YouTube anhören">YouTube ↗</a><a class="song-link service-apple" href="https://music.apple.com/us/song/himmel-auf-erden/6845314060" target="_blank" rel="noopener noreferrer" aria-label="Himmel auf Erden auf Apple Music anhören">Apple Music ↗</a></div>
+            </div>
+          </article>
+          <article class="song">
+            <a class="song-coverlink" href="lieder/das-trinken-ist-des-muellers-lust/" aria-label="Liedakte zu Das Trinken ist des Müllers Lust öffnen"><img src="cover-das-trinken-ist-des-muellers-lust.webp" width="820" height="820" loading="lazy" alt="Cover von Das Trinken ist des Müllers Lust – Farbenschwarz"></a>
+            <div class="song-copy">
+              <h3 class="song-title"><a href="lieder/das-trinken-ist-des-muellers-lust/" aria-label="Liedakte zu Das Trinken ist des Müllers Lust öffnen">Das Trinken ist des Müllers Lust</a></h3>
+              <p class="song-note">Elf Bier, ein treuer Lieferant und die Nudelwalze als Finale.</p>
+              <div class="song-links"><a class="song-link service-spotify" href="https://open.spotify.com/intl-de/track/6dTRPNcIdNkhylQM0Tup0m" target="_blank" rel="noopener noreferrer" aria-label="Das Trinken ist des Müllers Lust auf Spotify anhören">Spotify ↗</a><a class="song-link service-youtube" href="https://www.youtube.com/watch?v=o3lQ9k4kkYE" target="_blank" rel="noopener noreferrer" aria-label="Das Trinken ist des Müllers Lust auf YouTube anhören">YouTube ↗</a><a class="song-link service-apple" href="https://music.apple.com/us/album/das-trinken-ist-des-m%C3%BCllers-lust/6821395256?i=6821395257" target="_blank" rel="noopener noreferrer" aria-label="Das Trinken ist des Müllers Lust auf Apple Music anhören">Apple Music ↗</a></div>
+            </div>
+          </article>
         </div>
         <div class="archive-invite">
           <div><strong>Das vollständige Liedarchiv</strong><p>Sämtliche musikalischen Vergehen von A bis Z. Mit Texten, Hintergründen und anderen schwer überprüfbaren Aussagen.</p></div>
@@ -279,9 +373,9 @@
       <div class="wrap listen-grid">
         <div><p class="section-index">Ungeniert online</p><h2 id="stream-title">Bitte <span>nicht</span><br>drücken.</h2><p>Farbenschwarz zum Anhören – das Bundesamt für Gesundheit rät aufgrund unklarer Hinweise der WHO vom Konsum ab.</p></div>
         <div class="links">
-          <a class="platform" href="https://open.spotify.com/intl-de/album/1kYuOJxweepOn4MtpElHUk" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart von Farbenschwarz auf Spotify öffnen"><span class="symbol" aria-hidden="true">♫</span><span><strong>Spotify</strong><small>Aktuelles Album ↗</small></span></a>
-          <a class="platform" href="https://www.youtube.com/playlist?list=OLAK5uy_lTOGLfwJxk0ReVRA35bdravcd4qFv8yV0" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart auf YouTube als Playlist öffnen"><span class="symbol" aria-hidden="true">▶</span><span><strong>YouTube</strong><small>Aktuelles Album ↗</small></span></a>
-          <a class="platform" href="https://music.apple.com/us/album/das-leben-ist-hart/6845314045" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart auf Apple Music öffnen"><span class="symbol" aria-hidden="true">♪</span><span><strong>Apple Music</strong><small>Aktuelles Album ↗</small></span></a>
+          <a class="platform service-spotify" href="https://open.spotify.com/intl-de/album/1kYuOJxweepOn4MtpElHUk" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart von Farbenschwarz auf Spotify öffnen"><span class="symbol" aria-hidden="true">♫</span><span><strong>Spotify</strong><small>Aktuelles Album ↗</small></span></a>
+          <a class="platform service-youtube" href="https://www.youtube.com/playlist?list=OLAK5uy_lTOGLfwJxk0ReVRA35bdravcd4qFv8yV0" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart auf YouTube als Playlist öffnen"><span class="symbol" aria-hidden="true">▶</span><span><strong>YouTube</strong><small>Aktuelles Album ↗</small></span></a>
+          <a class="platform service-apple" href="https://music.apple.com/us/album/das-leben-ist-hart/6845314045" target="_blank" rel="noopener noreferrer" aria-label="Das Album Das Leben ist hart auf Apple Music öffnen"><span class="symbol" aria-hidden="true">♪</span><span><strong>Apple Music</strong><small>Aktuelles Album ↗</small></span></a>
         </div>
       </div>
     </section>
